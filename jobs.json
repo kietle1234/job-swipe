@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T06:57:24-06:00",
+  "updatedAt": "2026-11-30T07:10:00-06:00",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -720,6 +720,38 @@
       "headsUp": "This is a QA/audit role, not hands-on payments ops. It asks for 4+ years running QA, audit, or compliance testing in financial services with working BSA/AML knowledge, plus experience across AML systems (KYC, EDD, TMS, sanctions). Crypto exchange setting. Coinbase caps applicants at 3 applications per 6 months. Pay is hourly (about $96K–$101K a year at full time).",
       "url": "https://www.coinbase.com/careers/positions/8415597?gh_jid=8415597",
       "ats": "Greenhouse"
+    },
+    {
+      "id": "bankunited-payments-operations-analyst-i",
+      "company": "BankUnited",
+      "title": "Payments Operations Analyst I - Remote",
+      "pay": "Not listed",
+      "location": "Remote (US) — 100% remote",
+      "lane": "Banking",
+      "highlights": [
+        "Fully remote ACH, wire, and RTP processing on BankUnited's deposit operations team",
+        "Daily report reconciliation, exception research, and SLA-driven processing — close to your deposit ops work",
+        "Asks for 5–7 years of deposit operations at a retail or commercial bank or proven high-level ACH/wire work, which you have"
+      ],
+      "headsUp": "Posted Nov 25, 2026. Pay isn't listed. This is an analyst-level (individual contributor) seat, a step down from your manager title. BankUnited is headquartered in Miami Lakes, FL; the posting says candidates in BankUnited's footprint may be given preference, and the requisition is coded to a Florida work-from-home location. Applications go through ADP.",
+      "url": "https://myjobs.adp.com/bankunitedexternal/cx/job-details?reqId=5001238917106",
+      "ats": "ADP"
+    },
+    {
+      "id": "first-business-bank-treasury-mgmt-support-associate-ii",
+      "company": "First Business Bank",
+      "title": "Treasury Management Support Associate II",
+      "pay": "Not listed",
+      "location": "Remote (US) — fully remote, 10am–7pm CT",
+      "lane": "Banking",
+      "highlights": [
+        "Fully remote treasury management support for business clients: ACH services, Positive Pay, remote deposit capture, business online banking",
+        "Product setup, client onboarding, troubleshooting, and training — NACHA rules knowledge is preferred, and you're AAP certified",
+        "Asks for 1–3+ years in treasury management, ACH operations, deposit operations, or commercial banking support"
+      ],
+      "headsUp": "Posted around Nov 5, 2026. Pay isn't listed (the posting mentions an annual incentive and profit sharing). This is an associate-level, client-facing support role, a step down from your manager title. The shift is 10am–7pm Central. The Jobvite page lists the location as \"Remote, Wisconsin\" while the description says fully remote, and it mentions occasional in-person client training, so confirm travel expectations.",
+      "url": "https://jobs.jobvite.com/firstbusinessbank/job/oYiVAfwv",
+      "ats": "Jobvite"
     }
   ]
 }
