@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:10:00-06:00",
+  "updatedAt": "2026-12-01T07:20:00-06:00",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -47,22 +47,6 @@
       ],
       "headsUp": "This is product/business operations for deposit products, not a classic back-office ACH or wire queue. It asks for 4+ years in business operations, strategy, or product operations, and prefers experience launching deposit products at a regulated fintech.",
       "url": "https://job-boards.greenhouse.io/truebill/jobs/8042051003",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "garner-payments-operations-analyst",
-      "company": "Garner Health",
-      "title": "Payments Operations Analyst",
-      "pay": "$65,000–$78,000 + equity",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Run weekly member payment cycles, funding, and the controls that keep payouts accurate",
-        "Work payment partners on file delivery, funding, error reports, and issue resolution",
-        "Investigate payment breaks end to end and improve trackers and workflows"
-      ],
-      "headsUp": "This sits on the Payments team within Claims Operations at a healthcare company, but the work is payment operations, not medical claims. It asks for 1–4 years in operations or analytics; payments, fintech, payroll, benefits, or healthcare experience is a plus, not a requirement. The posted range may be light for a current operations manager.",
-      "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6238643004",
       "ats": "Greenhouse"
     },
     {
@@ -546,22 +530,6 @@
       "ats": "Greenhouse"
     },
     {
-      "id": "gravie-compliance-analyst",
-      "company": "Gravie",
-      "title": "Compliance Analyst",
-      "pay": "$66,000–$88,000",
-      "location": "Remote (US)",
-      "lane": "Healthcare",
-      "highlights": [
-        "Requires 2+ years in a highly regulated industry, and finance qualifies",
-        "Run risk-based oversight reviews and internal audits of claims processing, enrollment, and benefit administration",
-        "Track regulatory changes, write policies and procedures, and support SOC 2 audit readiness"
-      ],
-      "headsUp": "The ideal candidate brings health plan compliance expertise (ACA, HIPAA, MHPAEA, ERISA plan documents), and he would be learning those rules. He'd be coming from bank compliance (NACHA, Reg E/CC) and has no healthcare experience. Some of the work is legislative monitoring and document review rather than operations.",
-      "url": "https://jobs.ashbyhq.com/gravie/3e1dcde3-25fb-44ad-83fc-3ca31ae14552",
-      "ats": "Ashby"
-    },
-    {
       "id": "parsley-health-customer-support-rep",
       "company": "Parsley Health",
       "title": "Customer Support Representative",
@@ -752,6 +720,38 @@
       "headsUp": "Posted around Nov 5, 2026. Pay isn't listed (the posting mentions an annual incentive and profit sharing). This is an associate-level, client-facing support role, a step down from your manager title. The shift is 10am–7pm Central. The Jobvite page lists the location as \"Remote, Wisconsin\" while the description says fully remote, and it mentions occasional in-person client training, so confirm travel expectations.",
       "url": "https://jobs.jobvite.com/firstbusinessbank/job/oYiVAfwv",
       "ats": "Jobvite"
+    },
+    {
+      "id": "bill-virtual-card-operations-manager",
+      "company": "BILL",
+      "title": "Virtual Card Operations Manager",
+      "pay": "$97,200–$121,100 (Zone 3, which lists Houston TX); higher zones up to $142,500",
+      "location": "Remote (US); remote-first company",
+      "lane": "Banking",
+      "highlights": [
+        "Run day-to-day performance of virtual card operations reps and leads across sites",
+        "Own card-ops economics: cost to serve, cost per transaction, partner spend",
+        "Build SOPs, playbooks, and training; partner with workforce management on capacity"
+      ],
+      "headsUp": "This leans revenue-focused: rep targets, incentive plans, outreach and win-back programs, quota attainment. Occasional site visits. SQL/Python and Tableau are a bonus, not required.",
+      "url": "https://job-boards.greenhouse.io/billcom/jobs/6269227004",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "axiscare-payment-operations-specialist",
+      "company": "AxisCare",
+      "title": "Payment Operations Specialist",
+      "pay": "Not listed",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Hands-on card and ACH payments role: funding timing, reversals, refunds, chargebacks",
+        "Own merchant onboarding/KYC applications through underwriting to adoption",
+        "Build payments playbooks and reporting; reports to the VP of Payments"
+      ],
+      "headsUp": "Pay is not posted (says competitive salary; employee medical, dental, and vision premiums are fully covered). The first focus is merchant onboarding, and merchant underwriting or PayFac experience is preferred, not required. A specialist role, not a manager title. Applies through BambooHR, not Greenhouse.",
+      "url": "https://axiscare.bamboohr.com/careers/178",
+      "ats": "BambooHR"
     }
   ]
 }
