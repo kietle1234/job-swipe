@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:20:00-06:00",
+  "updatedAt": "2026-12-02T07:20:00-06:00",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -210,22 +210,6 @@
       "ats": "Greenhouse"
     },
     {
-      "id": "garner-concierge-associate",
-      "company": "Garner Health",
-      "title": "Concierge Associate",
-      "pay": "$22/hour (plus $0.50/hour for English/Spanish bilingual)",
-      "location": "Remote (US); shifts scheduled between 8:00am and 10:00pm Eastern Time",
-      "lane": "Healthcare",
-      "highlights": [
-        "Guide members by phone, chat, and email as they use their healthcare benefits",
-        "Help people find high-quality, lower-cost care and explain benefits and claims at a high level",
-        "Healthcare experience is preferred, not required; 2+ years of call-center or customer-service experience is required"
-      ],
-      "headsUp": "This is a member-facing concierge role, not payments or claims operations. Shifts fall between 8:00am and 10:00pm Eastern, and preferences are collected in interviews but not guaranteed. A five-week training period precedes the final schedule. The Spanish bilingual bump does not apply to English/Vietnamese.",
-      "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6261929004",
-      "ats": "Greenhouse"
-    },
-    {
       "id": "midi-rcm-specialist-contract",
       "company": "Midi Health",
       "title": "Revenue Cycle Specialist (Contract)",
@@ -304,22 +288,6 @@
       "headsUp": "This is platform/process operations at a health-and-social-care network tech company, not patient-facing work; no healthcare experience is listed as required. It mentions experience with Jira or Asana-type task tools. Background check includes education verification.",
       "url": "https://job-boards.greenhouse.io/uniteus/jobs/8944898002",
       "ats": "Greenhouse"
-    },
-    {
-      "id": "grow-therapy-specialist-i-client-support",
-      "company": "Grow Therapy",
-      "title": "Specialist I, Client Support",
-      "pay": "$24.04/hour + equity",
-      "location": "Remote (US)",
-      "lane": "Healthcare",
-      "highlights": [
-        "Support therapy clients and providers by chat, messaging, and phone",
-        "Explain insurance, billing, and platform questions in plain language and investigate root causes",
-        "Only requires 1+ year in any customer-facing role"
-      ],
-      "headsUp": "Entry-level, non-exempt support role with productivity and response-time targets and an assigned schedule. Pay is well below his current level. Insurance and billing topics will be learned on the job.",
-      "url": "https://jobs.ashbyhq.com/grow-therapy/736990d1-6bcc-4611-a63b-016fe9575d0c",
-      "ats": "Ashby"
     },
     {
       "id": "ramp-manager-fraud-operations",
@@ -546,22 +514,6 @@
       "ats": "Greenhouse"
     },
     {
-      "id": "seedtrust-manager-funding-disbursement-ops",
-      "company": "SeedTrust",
-      "title": "Manager of Funding & Disbursement Operations",
-      "pay": "Not listed",
-      "location": "Remote (US only)",
-      "lane": "Banking",
-      "highlights": [
-        "Lead a remote, cross-cultural team across payment and deposit operations at an escrow fund manager",
-        "Own controls over payment approvals, check releases, ACH/NACHA processes, and segregation of duties",
-        "Asks for 5+ years in payments/banking ops with 2+ years managing people, which matches his deposit ops manager background"
-      ],
-      "headsUp": "Pay is not posted (benefits listed: medical/dental/vision, 401(k), unlimited PTO). Applications go through JazzHR with a short questionnaire. Interviews are live on camera, references include a former manager, and the role needs authorization on the company's bank accounts, so there's a background check after the offer. Experience managing remote teams across time zones is listed as a requirement.",
-      "url": "https://seedtrust.applytojob.com/apply/KKjRbYBIWv/Manager-Of-Funding-Disbursement-Operations",
-      "ats": "JazzHR"
-    },
-    {
       "id": "branch-risk-recovery-contact-ops-manager",
       "company": "Branch",
       "title": "Risk and Recovery Contact Operations Manager",
@@ -639,22 +591,6 @@
       ],
       "headsUp": "This is a senior role asking for 7+ years in operations, QA, training, or performance management, with real experience designing QA scorecards, calibration, and onboarding/training programs at scale. It is an influence role (you won't directly manage the frontline staff). They expect an AI-first approach to analysis. Full-time W2; no visa sponsorship.",
       "url": "https://job-boards.greenhouse.io/midihealth/jobs/4757526005",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "srs-acquiom-payments-analyst",
-      "company": "SRS Acquiom",
-      "title": "Payments Analyst",
-      "pay": "$60,000–$70,000",
-      "location": "Remote (contiguous US); hybrid only if within 20 miles of Denver",
-      "lane": "Banking",
-      "highlights": [
-        "Create daily payment files for bank partners and meet the payment deadline",
-        "Research returned or delayed payments and process stop-check requests",
-        "Review shareholder documentation and payment packets for M&A deals, handling PII with care"
-      ],
-      "headsUp": "Pay is below Kiet's current level, and the role is more document-processing than ACH management: mailed Letters of Transmittal, data entry, and follow-up with security holders. It asks for 1–4 years of experience, so he is overqualified. Remote hires visit the Denver HQ about three times a year, and some evening or weekend hours may come up around deal deadlines.",
-      "url": "https://job-boards.greenhouse.io/srsacquiom/jobs/5243915007",
       "ats": "Greenhouse"
     },
     {
@@ -752,6 +688,22 @@
       "headsUp": "Pay is not posted (says competitive salary; employee medical, dental, and vision premiums are fully covered). The first focus is merchant onboarding, and merchant underwriting or PayFac experience is preferred, not required. A specialist role, not a manager title. Applies through BambooHR, not Greenhouse.",
       "url": "https://axiscare.bamboohr.com/careers/178",
       "ats": "BambooHR"
+    },
+    {
+      "id": "climate-first-retail-banking-training-manager",
+      "company": "Climate First Bank",
+      "title": "Retail Banking Training Manager",
+      "pay": "Not listed",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Train branch, digital banking, and service teams on deposit products, account servicing, and operational workflows",
+        "Partner directly with Deposit Operations and build job aids, guides, and new-hire training, including Jack Henry systems",
+        "Asks for 3+ years of training, coaching, or onboarding staff in retail banking or deposit operations, which fits a deposit ops manager who has trained a team"
+      ],
+      "headsUp": "Pay is not posted. This is a training role, not an operations role, and formal training facilitation experience is preferred. Jack Henry experience is preferred, not required. Climate First is a mission-driven Florida bank; its other postings mention Eastern Time hours and occasional travel.",
+      "url": "https://job-boards.greenhouse.io/climatefirstbank/jobs/4529572009",
+      "ats": "Greenhouse"
     }
   ]
 }
