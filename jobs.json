@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:20:00-06:00",
+  "updatedAt": "2026-12-03T07:25:00-06:00",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -370,22 +370,6 @@
       "ats": "Ashby"
     },
     {
-      "id": "oscar-senior-specialist-process-improvement-siu",
-      "company": "Oscar Health",
-      "title": "Senior Specialist, Process Improvement (SIU)",
-      "pay": "$67,813–$89,005 + annual performance bonus (CA, CT, NJ, NY, WA: $75,348–$98,894)",
-      "location": "Remote (US; Texas eligible, with some states excluded); occasional travel",
-      "lane": "Healthcare",
-      "highlights": [
-        "Handle Special Investigations Unit (fraud) intake, triage, and tip research at a health insurer",
-        "Run root-cause analysis on escalated issues and turn the findings into process and tech fixes",
-        "Healthcare experience isn't required. Operations-analyst and process-improvement backgrounds qualify"
-      ],
-      "headsUp": "Requires a bachelor's degree or 4+ years of equivalent experience, 2+ years in a technical, operations-analyst, or process-improvement role, and 2+ years working with large datasets in Excel or a database language. Expect data analysis and writing requirements more than casework.",
-      "url": "https://oscarhealth.com/careers/jobs/8312400-senior-specialist-process-improvement-siu?gh_jid=8312400",
-      "ats": "Greenhouse"
-    },
-    {
       "id": "upstart-fraud-analyst-secured-lending",
       "company": "Upstart",
       "title": "Fraud Analyst, Secured Lending",
@@ -703,6 +687,54 @@
       ],
       "headsUp": "Pay is not posted. This is a training role, not an operations role, and formal training facilitation experience is preferred. Jack Henry experience is preferred, not required. Climate First is a mission-driven Florida bank; its other postings mention Eastern Time hours and occasional travel.",
       "url": "https://job-boards.greenhouse.io/climatefirstbank/jobs/4529572009",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "coinbase-analyst-ii-treasury-operations",
+      "company": "Coinbase",
+      "title": "Analyst II, Treasury Operations (Bank Administration)",
+      "pay": "$39.15–$46.06 per hour (as posted)",
+      "location": "Remote (US); quarterly in-person working sessions",
+      "lane": "Banking",
+      "highlights": [
+        "Run bank account opening, maintenance, and closure across Coinbase's 40+ entities and global banking partners",
+        "Handle KYC requests and documentation for partner banks, working with Compliance, Legal, and Finance",
+        "Only 1+ year of treasury, banking, or financial operations experience required, so 10+ years of bank ops clears the bar easily"
+      ],
+      "headsUp": "This is a junior, hands-on admin role (Analyst II), so pay is lower than a manager title. The posting calls the range an annual base salary, but the figures are hourly. It asks for direct bank account administration, KYC documentation, and user-access control experience, and expects you to use generative AI in daily work. Coinbase limits you to 3 applications in 6 months, and there is already a Coinbase card on the deck, so pick the one you want most. Expect quarterly in-person sessions.",
+      "url": "https://www.coinbase.com/careers/positions/8360494?gh_jid=8360494",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "tebra-associate-risk-operations-analyst",
+      "company": "Tebra",
+      "title": "Associate Risk Operations Analyst",
+      "pay": "$62,000–$71,000",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Review and process ACH rejections and Notices of Change, plus daily chargebacks",
+        "Investigate unusual payment activity and suspected fraud, and do KYC/due diligence on merchants",
+        "Payments risk at a healthcare-software company. It needs no healthcare background, just fraud and payments experience"
+      ],
+      "headsUp": "Asks for 3+ years of merchant underwriting, risk, fraud prevention, or investigations experience in fintech or financial services. Card brand rules and payments verification tools are listed, and merchant underwriting may be newer to you. It is an associate-level role, so pay is modest for your experience. A bachelor's degree or equivalent experience is accepted.",
+      "url": "https://job-boards.greenhouse.io/tebra/jobs/4755953005",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "zocdoc-specialist-customer-experience",
+      "company": "Zocdoc",
+      "title": "Specialist, Customer Experience",
+      "pay": "$23–$28 per hour",
+      "location": "Remote (US)",
+      "lane": "Healthcare",
+      "highlights": [
+        "Support healthcare provider accounts by phone, email, and chat on Zocdoc's booking platform",
+        "Needs customer service experience. Healthcare or tech experience is preferred, not required",
+        "100% paid employee health benefit options and a 401(k) match"
+      ],
+      "headsUp": "This is a frontline customer service role, and you're evaluated on upselling features to provider customers, so it has a sales component. Pay is hourly and well below your banking level. It does not use your ACH or deposit ops experience.",
+      "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8434998",
       "ats": "Greenhouse"
     }
   ]
