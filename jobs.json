@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:25:00-06:00",
+  "updatedAt": "2026-12-04T07:11:00-06:00",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -418,22 +418,6 @@
       "ats": "Lever"
     },
     {
-      "id": "lyra-health-manager-operations",
-      "company": "Lyra Health",
-      "title": "Manager, Operations (Clinical Ops – Enrollment)",
-      "pay": "$119,500–$146,000",
-      "location": "Remote (US)",
-      "lane": "Healthcare",
-      "highlights": [
-        "Run a queue-based enrollment team: KPIs, schedule adherence, SLAs, and daily staffing",
-        "Act as the Salesforce/CRM process expert and write requirements for Product and Engineering",
-        "Requires 3+ years managing a contact center or queue-based operations team; healthcare experience is not listed as a requirement"
-      ],
-      "headsUp": "The posting wants deep Salesforce/CRM workflow skills and a track record of driving conversion metrics, which is closer to contact-center or inside-sales management than bank back-office work. Expect a change-management role on a team that is being restructured.",
-      "url": "https://jobs.lever.co/lyrahealth/c0a2d636-b683-4ca4-b123-9779f0d9d442",
-      "ats": "Lever"
-    },
-    {
       "id": "paxos-senior-compliance-associate-kyc",
       "company": "Paxos",
       "title": "Senior Compliance Associate, KYC",
@@ -448,22 +432,6 @@
       "headsUp": "Paxos is a regulated blockchain and stablecoin company, so customers and products are crypto-focused. The role is KYC review, not payments operations, and expects strong independent KYC case judgment. Paxos warns of recruiter scams: apply only through paxos.com/careers or the Ashby link, and trust only @paxos.com emails.",
       "url": "https://jobs.ashbyhq.com/paxos/12285dd7-2993-4da2-946f-ddd6f768e0bd",
       "ats": "Ashby"
-    },
-    {
-      "id": "rocket-money-senior-analyst-fraud-aml",
-      "company": "Rocket Money",
-      "title": "Senior Analyst, Fraud and AML",
-      "pay": "$100,000–$125,000 + bonus",
-      "location": "Remote (US), including Remote (EST); offices in Detroit, New York, San Francisco, and Washington, DC",
-      "lane": "Banking",
-      "highlights": [
-        "Triage and work fraud and AML alert queues: account takeover, first-party and ACH abuse, money mules",
-        "Run multi-account investigations through SAR referrals and bank partner escalations",
-        "Own queue SLAs and quality checks, and tune rules to cut false positives"
-      ],
-      "headsUp": "Requires 4+ years of fraud operations with AML compliance for deposit and/or brokerage products at a fintech. His fraud and disputes work is at a bank, not a fintech, and he hasn't done AML/SAR queue work as his main job, so the application should lead with the bank fraud and ACH experience. CAMS, CFE, or similar certifications are preferred.",
-      "url": "https://job-boards.greenhouse.io/truebill/jobs/8041700003",
-      "ats": "Greenhouse"
     },
     {
       "id": "maven-manager-payments-reconciliation",
@@ -735,6 +703,54 @@
       ],
       "headsUp": "This is a frontline customer service role, and you're evaluated on upselling features to provider customers, so it has a sales component. Pay is hourly and well below your banking level. It does not use your ACH or deposit ops experience.",
       "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8434998",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "pathward-tax-customer-communications-specialist",
+      "company": "Pathward, N.A.",
+      "title": "Tax Customer Communications Specialist",
+      "pay": "$50,000–$84,000",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Handle complex chat, email, and outbound-call issues for Pathward's tax business clients (EROs) and taxpayers",
+        "Do quality reviews of check images, ID documents, and account details, plus ERO account setup and alerts",
+        "Train and mentor new communication agents, which fits your experience leading an ops team"
+      ],
+      "headsUp": "This is a customer communications and QA role in Pathward's tax-refund business, not deposit or payments ops, and the pay floor is below your current level. It asks for a bachelor's degree or equivalent experience. Expect 1–2 trips a year for offsites (overnight stays possible). The work may follow tax season, so ask about peak-season hours.",
+      "url": "https://job-boards.greenhouse.io/pathward/jobs/6279851004",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "oscar-member-provider-care-specialist",
+      "company": "Oscar Health",
+      "title": "Member & Provider Care Specialist",
+      "pay": "$22.00/hour",
+      "location": "Remote; must live in AZ, FL, GA, or TX",
+      "lane": "Healthcare",
+      "highlights": [
+        "Escalations team: resolve complex member and provider issues by phone, secure message, and email",
+        "Requires customer support experience (1+ years) and escalations experience, not healthcare experience",
+        "Texas residents are eligible. Benefits include 15 days of vacation a year and 11 paid holidays"
+      ],
+      "headsUp": "Pay is a flat $22/hour, far below your banking pay. Claims experience and Spanish are listed as bonus points; you have neither, but they aren't required. This is queue-based phone and caseload work at a health insurer.",
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8435650",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "modern-health-provider-experience-associate",
+      "company": "Modern Health",
+      "title": "Provider Experience Associate",
+      "pay": "$49,680–$58,400",
+      "location": "Remote; TX, OR, AZ, CO, ID, MT, NV, NM, ND, SD, UT, or WY",
+      "lane": "Healthcare",
+      "highlights": [
+        "Support the mental health platform's provider network through Zendesk tickets and troubleshooting",
+        "Asks for 2+ years of customer-facing, support, or operations work; no healthcare experience required",
+        "Process-improvement work: spot recurring issues and build documentation and workflows"
+      ],
+      "headsUp": "US staff outside Pacific time must work at least 6 hours between 8 am and 5 pm Pacific (10 am–7 pm Central), and they prefer Mountain or Pacific time residents. The work is mostly written support, and a writing sample or exercise may be requested. Pay is well below your banking level.",
+      "url": "https://job-boards.greenhouse.io/modernhealth/jobs/8952363002",
       "ats": "Greenhouse"
     }
   ]
