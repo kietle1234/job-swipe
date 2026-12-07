@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:11:00-06:00",
+  "updatedAt": "2026-12-07T07:10:00-06:00",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -258,22 +258,6 @@
       "ats": "Greenhouse"
     },
     {
-      "id": "pathward-bsa-aml-analyst-ii-partner-oversight",
-      "company": "Pathward, N.A.",
-      "title": "BSA AML Analyst II, Partner Oversight",
-      "pay": "$50,000–$84,000 + annual performance incentive",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Second-line BSA/AML/CFT and OFAC oversight reviews of business lines and fintech partners",
-        "Assess internal controls, support remediation, and advise the first line on AML questions",
-        "Review new products and regulatory changes for BSA/OFAC impact"
-      ],
-      "headsUp": "This is a compliance (second line of defense) role, not operations. It asks for working knowledge of BSA/AML/CFT and OFAC plus 2–4 years of related compliance, risk, audit, or financial-crime experience. CAMS and third-party/partner oversight experience are preferred.",
-      "url": "https://job-boards.greenhouse.io/pathward/jobs/6225699004",
-      "ats": "Greenhouse"
-    },
-    {
       "id": "unite-us-operations-analyst",
       "company": "Unite Us",
       "title": "Operations Analyst",
@@ -304,22 +288,6 @@
       "headsUp": "Requires at least 8 years in risk management covering account takeovers and a broad range of payment fraud, plus at least 2 years building and managing teams. It also expects you to use AI in your daily work. This is card/fintech fraud (corporate cards, bill pay), not bank deposit operations. Includes on-call incident duties.",
       "url": "https://jobs.ashbyhq.com/ramp/ad8bb2ef-9c8a-4379-829a-47143257a23b",
       "ats": "Ashby"
-    },
-    {
-      "id": "mercury-senior-risk-investigator-fraud-incident",
-      "company": "Mercury",
-      "title": "Senior Risk Investigator — Fraud Incident Management & Partner Response",
-      "pay": "$138,800–$173,500 (US outside NYC, LA, Seattle, and the SF Bay Area; those markets are $154,200–$192,800) + equity",
-      "location": "Remote (US); also listed for San Francisco, New York, and Portland",
-      "lane": "Banking",
-      "highlights": [
-        "Lead fraud incidents across Mercury products: account takeover, card testing, mule/ring activity, and first-party fraud",
-        "Recommend containment, reimbursement, and account actions, then run the postmortems",
-        "Write incident reports and partner-bank or regulator responses alongside Mercury's bank partners (Choice, Column)"
-      ],
-      "headsUp": "Senior individual contributor role, not a people-manager title. Requires 6+ years in fraud investigations, risk operations, or financial crimes, with hands-on first- and third-party fraud casework and experience leading high-severity incidents. Strong writing for examiner- or executive-facing memos is a must.",
-      "url": "https://job-boards.greenhouse.io/mercury/jobs/6251682004",
-      "ats": "Greenhouse"
     },
     {
       "id": "branch-compliance-analyst",
@@ -751,6 +719,38 @@
       ],
       "headsUp": "US staff outside Pacific time must work at least 6 hours between 8 am and 5 pm Pacific (10 am–7 pm Central), and they prefer Mountain or Pacific time residents. The work is mostly written support, and a writing sample or exercise may be requested. Pay is well below your banking level.",
       "url": "https://job-boards.greenhouse.io/modernhealth/jobs/8952363002",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "affirm-customer-advocacy-associate-ii",
+      "company": "Affirm",
+      "title": "Customer Advocacy Associate II",
+      "pay": "$53,000–$73,000 (Texas and most states; $60K–$80K in CA, WA, NY, NJ, CT)",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Investigate and resolve escalated customer complaints filed with Affirm's bank partners and executive leadership",
+        "Work with Compliance, Legal, and Risk teams to fix root causes, which fits your disputes and regulatory background",
+        "Asks for only 1+ year in operations or customer support, so your 10+ years of bank ops clears the bar easily"
+      ],
+      "headsUp": "This is an associate-level complaints role, and the pay is below your current manager level; Affirm says new hires usually start near the bottom of the range. Customer contact is mostly by email. New hires are invited to an in-person onboarding.",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8221726003",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "srs-acquiom-kyc-aml-analyst",
+      "company": "SRS Acquiom",
+      "title": "KYC/AML Analyst",
+      "pay": "$75,000–$85,000",
+      "location": "Remote (contiguous US); up to 4 Denver trips a year",
+      "lane": "Banking",
+      "highlights": [
+        "Run the day-to-day Customer Identification Program (CIP) for the company's broker-dealer AML program",
+        "Handle KYC requests with the relationship team and coordinate with bank and insurance partners on AML reliance",
+        "Help design and improve CIP procedures and take part in independent AML testing"
+      ],
+      "headsUp": "It requires a bachelor's degree and 3+ years working in AML compliance programs at a regulated financial institution, including CIP and beneficial ownership on business customers. Your deposit-ops CIP and fraud work may count, but this is a compliance role, not operations. FINRA AML experience is expected, and a Series 26 or 27 is strongly preferred. The application has a required short essay on the company's core values.",
+      "url": "https://job-boards.greenhouse.io/srsacquiom/jobs/5316218007",
       "ats": "Greenhouse"
     }
   ]
