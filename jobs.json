@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:10:00-06:00",
+  "updatedAt": "2026-12-09T07:10:00-06:00",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -162,22 +162,6 @@
       "ats": "Ashby"
     },
     {
-      "id": "climate-first-treasury-management-specialist",
-      "company": "Climate First Bank",
-      "title": "Treasury Management Specialist",
-      "pay": "Not listed",
-      "location": "Remote (US); Eastern Time hours",
-      "lane": "Banking",
-      "highlights": [
-        "Implement and maintain commercial Treasury Management and Business Online Banking clients",
-        "Set up ACH origination, domestic and international wires, Positive Pay, and RDC with entitlements and limits",
-        "AAP is listed as a plus and NACHA knowledge is preferred"
-      ],
-      "headsUp": "Pay is not posted. At least one year of hands-on Jack Henry experience is listed as required (SilverLake or Jack Henry Treasury Management strongly preferred), so this only fits if you have used Jack Henry. Hours follow Eastern Time, occasional U.S. travel is required, and the bank is a tobacco-free employer.",
-      "url": "https://job-boards.greenhouse.io/climatefirstbank/jobs/4463617009",
-      "ats": "Greenhouse"
-    },
-    {
       "id": "jukebox-health-member-engagement-coordinator",
       "company": "Jukebox Health",
       "title": "Member Engagement Coordinator",
@@ -290,22 +274,6 @@
       "ats": "Ashby"
     },
     {
-      "id": "branch-compliance-analyst",
-      "company": "Branch",
-      "title": "Compliance Analyst",
-      "pay": "$90,000–$97,000",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Review transaction-monitoring alerts (mostly cash/credit loads) and escalate unusual activity",
-        "Triage customer complaints for UDAAP and EFTA/Reg E issues and draft responses on deadline",
-        "NACHA rules and Reg CC/DD familiarity is listed as a plus"
-      ],
-      "headsUp": "Requires 2–4 years of compliance experience in financial services plus working knowledge of BSA/AML, OFAC, and Reg E. Deposit operations work counts only if you can frame it as compliance (for example, ACH rules audits as an AAP). CAMS or CRCM is a plus, not required.",
-      "url": "https://job-boards.greenhouse.io/branch/jobs/8207561003",
-      "ats": "Greenhouse"
-    },
-    {
       "id": "pathward-fraud-analyst-advisor",
       "company": "Pathward, N.A.",
       "title": "Fraud Analyst Advisor",
@@ -368,22 +336,6 @@
       "headsUp": "Requires a bachelor's degree, solid BSA/AML investigations and transaction-monitoring (SAM) experience, and prior supervision of analysts. Actimize/FCRM knowledge is expected and CAMS is preferred. His background is fraud/disputes and deposit ops, so BSA case depth is the gap to address.",
       "url": "https://job-boards.greenhouse.io/pathward/jobs/6225581004",
       "ats": "Greenhouse"
-    },
-    {
-      "id": "included-health-referral-support-advocate",
-      "company": "Included Health",
-      "title": "Referral Support Advocate (Contract)",
-      "pay": "$20/hour (contract-to-hire)",
-      "location": "Remote (US)",
-      "lane": "Healthcare",
-      "highlights": [
-        "Find high-quality doctors for members and coordinate appointment scheduling",
-        "Gather provider-office details (availability, insurance contracts, conditions treated)",
-        "Only requires 1+ year of data entry plus strong communication skills; no healthcare experience required"
-      ],
-      "headsUp": "Contract-to-hire at $20/hour, far below his banking pay. It is a queue-based role with speed and quality targets. Insurance plan knowledge is learned on the job.",
-      "url": "https://jobs.lever.co/includedhealth/795500b2-5c16-48b1-9472-485e211a1cc8",
-      "ats": "Lever"
     },
     {
       "id": "paxos-senior-compliance-associate-kyc",
@@ -495,22 +447,6 @@
       ],
       "headsUp": "This is a senior role asking for 7+ years in operations, QA, training, or performance management, with real experience designing QA scorecards, calibration, and onboarding/training programs at scale. It is an influence role (you won't directly manage the frontline staff). They expect an AI-first approach to analysis. Full-time W2; no visa sponsorship.",
       "url": "https://job-boards.greenhouse.io/midihealth/jobs/4757526005",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "twilio-fraud-specialist-supplier-ops",
-      "company": "Twilio",
-      "title": "Fraud Specialist, Supplier Operations & Governance",
-      "pay": "$108,720–$135,900 (posted for CO, HI, IL, MD, MA, MN, VT; Texas pay discussed during hiring)",
-      "location": "Remote (US); not open in CA, CT, NJ, NY, PA, WA, or the DC area",
-      "lane": "Banking",
-      "highlights": [
-        "Own customer and vendor billing disputes end to end, from intake to documented resolution",
-        "Investigate fraudulent misuse and billing errors and build data-backed dispute cases",
-        "Negotiate settlements and payment terms with customers and carriers, and build dashboards for dispute metrics"
-      ],
-      "headsUp": "This is telecom fraud (artificially inflated SMS/voice traffic, international revenue share fraud), not bank fraud. Kiet's disputes and fraud background fits, but the telecom knowledge is new to him (it's listed as preferred, not required). It requires 8+ years in fraud ops, collections, customer success, or a related field, plus negotiation experience and Excel/Sheets, Looker, or SQL data work. Occasional travel may be needed. Applications are expected to close around Dec 30, 2026.",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8386095",
       "ats": "Greenhouse"
     },
     {
@@ -703,6 +639,70 @@
       ],
       "headsUp": "It requires a bachelor's degree and 3+ years working in AML compliance programs at a regulated financial institution, including CIP and beneficial ownership on business customers. Your deposit-ops CIP and fraud work may count, but this is a compliance role, not operations. FINRA AML experience is expected, and a Series 26 or 27 is strongly preferred. The application has a required short essay on the company's core values.",
       "url": "https://job-boards.greenhouse.io/srsacquiom/jobs/5316218007",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "stripe-fraud-operations-manager",
+      "company": "Stripe",
+      "title": "Fraud Operations Manager",
+      "pay": "Not listed",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Lead and coach a team of fraud investigators/analysts at a major payments company",
+        "Set strategy and scale Fraud Operations for Stripe's evolving fraud landscape",
+        "Minimum bar (10+ years in fraud, risk, or management, 2+ leading teams) lines up with your ops-manager background"
+      ],
+      "headsUp": "Pay is not posted in the listing. Preferred skills lean on data analysis, root-cause work, and building dashboards. This is a people-manager role at a fast-moving tech company.",
+      "url": "https://stripe.com/jobs/search?gh_jid=8175832",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "stripe-risk-operations-analyst",
+      "company": "Stripe",
+      "title": "Risk Operations Analyst",
+      "pay": "Not listed",
+      "location": "Remote (US) or Chicago/Atlanta",
+      "lane": "Banking",
+      "highlights": [
+        "Risk operations at Stripe: scale operational processes and drive measurable improvements",
+        "Use feedback patterns and data to improve process and tooling",
+        "Needs 5+ years in risk management, compliance, or operations, which you have"
+      ],
+      "headsUp": "Pay is not posted in the listing. Individual-contributor analyst role (not a manager title) with an emphasis on using data to tell a story and influence solutions.",
+      "url": "https://stripe.com/jobs/search?gh_jid=7230921",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "rocket-money-team-leader-customer-support",
+      "company": "Rocket Money",
+      "title": "Team Leader, Customer Support",
+      "pay": "$60,000–$75,000 + bonus",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Lead a customer support team at a consumer personal-finance app",
+        "Needs 3+ years in customer service plus team-lead experience (5+ direct reports preferred)",
+        "Fully remote with Central Time hours"
+      ],
+      "headsUp": "Schedule is Tuesday–Saturday, 9am–5pm Central. Preferred: B2C tech background, Looker, and Intercom.",
+      "url": "https://job-boards.greenhouse.io/truebill/jobs/7818110003",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "bill-customer-care-advisor",
+      "company": "BILL",
+      "title": "Customer Care Advisor",
+      "pay": "$22–$26/hour (Houston zone; $23–$31/hour in higher-cost zones)",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Resolve complex, escalated customer issues for a business payments platform",
+        "Find root causes and recommend process and knowledge improvements",
+        "Needs 4 years in a complex service environment, 3 handling escalations"
+      ],
+      "headsUp": "Hourly frontline role, below your usual pay level. Expect quality, resolution-rate, and schedule-adherence targets, and required product certifications after hire.",
+      "url": "https://www.bill.com/job?6255443004&gh_jid=6255443004",
       "ats": "Greenhouse"
     }
   ]
