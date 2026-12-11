@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:10:00-06:00",
+  "updatedAt": "2026-12-11T07:15:00-06:00",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -258,22 +258,6 @@
       "ats": "Greenhouse"
     },
     {
-      "id": "ramp-manager-fraud-operations",
-      "company": "Ramp",
-      "title": "Manager, Fraud Operations",
-      "pay": "$155K–$230K + equity (multiple ranges)",
-      "location": "Remote (US); also listed for New York (HQ), San Francisco, and Remote (Canada)",
-      "lane": "Banking",
-      "highlights": [
-        "Lead and grow a team of Fraud Operations Specialists who review alerts, investigate, and recover funds against SLAs",
-        "Own fraud response across payments, transactions, credit limit changes, and collections, including incident on-call and sensitive escalations",
-        "NACHA, Reg E, and Visa Core rules experience is listed as a nice-to-have"
-      ],
-      "headsUp": "Requires at least 8 years in risk management covering account takeovers and a broad range of payment fraud, plus at least 2 years building and managing teams. It also expects you to use AI in your daily work. This is card/fintech fraud (corporate cards, bill pay), not bank deposit operations. Includes on-call incident duties.",
-      "url": "https://jobs.ashbyhq.com/ramp/ad8bb2ef-9c8a-4379-829a-47143257a23b",
-      "ats": "Ashby"
-    },
-    {
       "id": "pathward-fraud-analyst-advisor",
       "company": "Pathward, N.A.",
       "title": "Fraud Analyst Advisor",
@@ -287,38 +271,6 @@
       ],
       "headsUp": "This is an analytics-heavy role (large datasets, predictive analytics, model and rule monitoring), not an operations manager seat. It typically requires 8+ years of related experience with a bachelor's degree or equivalent. A master's degree is preferred, and consumer-credit experience is a plus.",
       "url": "https://job-boards.greenhouse.io/pathward/jobs/6225532004",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "column-compliance-analyst-contract",
-      "company": "Column",
-      "title": "Compliance Analyst (Contract)",
-      "pay": "$35.00–$40.00/hour (non-exempt, overtime-eligible)",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Run compliance testing across Column N.A.'s products and its fintech partners",
-        "Document findings, find control gaps, and work with partners to fix them",
-        "Track regulatory changes and make sure processes are ready before effective dates"
-      ],
-      "headsUp": "This is a fixed-term six-month contract that may be extended. Requires 3+ years in compliance or audit and a bachelor's degree or equivalent experience. Your NACHA AAP and ACH audit work is the best angle. CRCM or CAMS is a plus.",
-      "url": "https://jobs.ashbyhq.com/column/fea359b9-5ac3-4812-a1f8-88fd6031cb89",
-      "ats": "Ashby"
-    },
-    {
-      "id": "upstart-fraud-analyst-secured-lending",
-      "company": "Upstart",
-      "title": "Fraud Analyst, Secured Lending",
-      "pay": "$115,800–$160,100 base + target bonus and equity",
-      "location": "Remote (US); periodic team onsites",
-      "lane": "Banking",
-      "highlights": [
-        "First-line fraud detection and investigation for Upstart's HELOC and auto lending lines",
-        "Build case files, escalation packages, and SAR referrals; track fraud trends and typologies",
-        "Requires 3+ years of fraud investigation or financial crimes work at a bank or regulated lender"
-      ],
-      "headsUp": "This is lending fraud (application, identity, income, collateral, and dealer fraud), not deposit or ACH fraud, and the posting expects hands-on consumer-lending fraud and SAR/BSA knowledge. It asks for a bachelor's degree or equivalent practical experience. CFE is preferred. Teams meet in person once or twice a quarter for 2–4 days.",
-      "url": "https://careers.upstart.com/jobs?gh_jid=8401278",
       "ats": "Greenhouse"
     },
     {
@@ -642,38 +594,6 @@
       "ats": "Greenhouse"
     },
     {
-      "id": "stripe-risk-operations-analyst",
-      "company": "Stripe",
-      "title": "Risk Operations Analyst",
-      "pay": "Not listed",
-      "location": "Remote (US) or Chicago/Atlanta",
-      "lane": "Banking",
-      "highlights": [
-        "Risk operations at Stripe: scale operational processes and drive measurable improvements",
-        "Use feedback patterns and data to improve process and tooling",
-        "Needs 5+ years in risk management, compliance, or operations, which you have"
-      ],
-      "headsUp": "Pay is not posted in the listing. Individual-contributor analyst role (not a manager title) with an emphasis on using data to tell a story and influence solutions.",
-      "url": "https://stripe.com/jobs/search?gh_jid=7230921",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "rocket-money-team-leader-customer-support",
-      "company": "Rocket Money",
-      "title": "Team Leader, Customer Support",
-      "pay": "$60,000–$75,000 + bonus",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Lead a customer support team at a consumer personal-finance app",
-        "Needs 3+ years in customer service plus team-lead experience (5+ direct reports preferred)",
-        "Fully remote with Central Time hours"
-      ],
-      "headsUp": "Schedule is Tuesday–Saturday, 9am–5pm Central. Preferred: B2C tech background, Looker, and Intercom.",
-      "url": "https://job-boards.greenhouse.io/truebill/jobs/7818110003",
-      "ats": "Greenhouse"
-    },
-    {
       "id": "bill-customer-care-advisor",
       "company": "BILL",
       "title": "Customer Care Advisor",
@@ -687,6 +607,38 @@
       ],
       "headsUp": "Hourly frontline role, below your usual pay level. Expect quality, resolution-rate, and schedule-adherence targets, and required product certifications after hire.",
       "url": "https://www.bill.com/job?6255443004&gh_jid=6255443004",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "affirm-manager-fraud-operations",
+      "company": "Affirm",
+      "title": "Manager, Fraud Operations",
+      "pay": "$128,000–$188,000 base (most US states); $145,000–$205,000 in CA, WA, NY, NJ, CT",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Lead multiple Fraud Operations teams and pods, including disputes and compliance work",
+        "Coach people leaders and individual contributors and drive productivity, quality and service-level metrics",
+        "Remote-first fintech with 100% subsidized medical, dental and vision"
+      ],
+      "headsUp": "This is a stretch: it asks for 6+ years of disputes and fraud work in fintech or tech, plus 5+ years managing people, including leading managers or senior ICs. AI tooling, Lean Six Sigma, and Python or SQL are listed as pluses.",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7821076003",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "pathward-manager-bsa-aml-ops-cases-2",
+      "company": "Pathward, N.A.",
+      "title": "Manager, BSA/AML Operations – Cases (Case Operations)",
+      "pay": "$72,000–$120,000 + annual incentive",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Supervise analysts on transaction-monitoring case investigations, EDD, and SAR referrals",
+        "Own case volumes, aging, SLAs and quality review, plus KPI and KRI reporting to management and the Board",
+        "Bank setting where ACH, card and deposit fund flows matter"
+      ],
+      "headsUp": "Bachelor's degree required; CAMS preferred. It wants solid BSA/AML investigations experience, prior supervision of analysts, and working knowledge of Actimize/FCRM monitoring systems.",
+      "url": "https://job-boards.greenhouse.io/pathward/jobs/6173734004",
       "ats": "Greenhouse"
     }
   ]
