@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:15:00-06:00",
+  "updatedAt": "2026-12-14T07:15:00-06:00",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -386,22 +386,6 @@
       "ats": "Greenhouse"
     },
     {
-      "id": "coinbase-risk-monitoring-analyst-iii",
-      "company": "Coinbase",
-      "title": "Risk & Monitoring Analyst III",
-      "pay": "$46.13–$48.56/hr",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "QA audits of transaction monitoring (TMS) and KYC cases for Coinbase's CX and Financial Crime Compliance teams",
-        "Root cause analysis on audit findings, turning them into procedure fixes and training",
-        "Build QA metrics and rubrics, and lead improvement projects end to end"
-      ],
-      "headsUp": "This is a QA/audit role, not hands-on payments ops. It asks for 4+ years running QA, audit, or compliance testing in financial services with working BSA/AML knowledge, plus experience across AML systems (KYC, EDD, TMS, sanctions). Crypto exchange setting. Coinbase caps applicants at 3 applications per 6 months. Pay is hourly (about $96K–$101K a year at full time).",
-      "url": "https://www.coinbase.com/careers/positions/8415597?gh_jid=8415597",
-      "ats": "Greenhouse"
-    },
-    {
       "id": "bankunited-payments-operations-analyst-i",
       "company": "BankUnited",
       "title": "Payments Operations Analyst I - Remote",
@@ -639,6 +623,38 @@
       ],
       "headsUp": "Bachelor's degree required; CAMS preferred. It wants solid BSA/AML investigations experience, prior supervision of analysts, and working knowledge of Actimize/FCRM monitoring systems.",
       "url": "https://job-boards.greenhouse.io/pathward/jobs/6173734004",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "rocket-money-customer-support-operations-analyst",
+      "company": "Rocket Money",
+      "title": "Customer Support Operations Analyst",
+      "pay": "$55,000–$75,000",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Run the Intercom support workspace: routing, rules, macros, tags, and seat management",
+        "Use support data (CSAT, first response time, routing accuracy) to find root causes and recommend fixes",
+        "Train frontline teams and Team Leaders and present changes to CX leadership"
+      ],
+      "headsUp": "This is a support-tools and analytics role, not a banking ops role. Hands-on Intercom (or similar support platform) admin experience and comfort with Looker-style data are preferred. Your customer service leadership and process work are the main fit.",
+      "url": "https://job-boards.greenhouse.io/truebill/jobs/8231714003",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "affirm-client-success-support-specialist-ii",
+      "company": "Affirm",
+      "title": "Client Success Support Specialist II",
+      "pay": "$89,000–$109,000 base (Texas and most states; $100K–$120K in CA, WA, NY, NJ, CT) + equity",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Support a large portfolio of Affirm merchants by phone, email, and proactive outreach",
+        "Resolve merchant questions by coordinating with internal teams",
+        "Review merchant performance data and run business reviews"
+      ],
+      "headsUp": "This sits on Affirm's Revenue team and leans toward account management, including spotting upsell opportunities. It asks for 2+ years in account management, client success, or a related client-facing role, plus Salesforce or a similar CRM. New hires usually start at the low end of the range and attend an in-person onboarding. No visa sponsorship.",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8219403003",
       "ats": "Greenhouse"
     }
   ]
