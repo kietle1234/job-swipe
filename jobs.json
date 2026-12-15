@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:15:00-06:00",
+  "updatedAt": "2026-12-15T07:30:00-06:00",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -98,22 +98,6 @@
       "ats": "Paylocity"
     },
     {
-      "id": "mercury-customer-support-specialist-risk",
-      "company": "Mercury",
-      "title": "Customer Support Specialist — Risk",
-      "pay": "$53,100–$64,400 (US outside NYC, LA, Seattle, and the SF Bay Area; those markets are $58,900–$71,600) + equity",
-      "location": "Remote (US); also listed for San Francisco, New York, and Portland",
-      "lane": "Banking",
-      "highlights": [
-        "Be the first point of contact for customers affected by risk actions such as account restrictions or closures",
-        "Handle written inquiries on restrictions, address updates, check disbursements, and business-structure changes",
-        "Coordinate with Mercury's AML, fraud, sanctions, and onboarding teams"
-      ],
-      "headsUp": "This is a customer-support role attached to risk operations, not a back-office payments or fraud-investigation queue. It asks for 2+ years in customer operations, ideally in fintech or banking, plus a foundational understanding of AML and risk. Mercury is a fintech, not an FDIC-insured bank.",
-      "url": "https://job-boards.greenhouse.io/mercury/jobs/6260859004",
-      "ats": "Greenhouse"
-    },
-    {
       "id": "ramp-fraud-operations-specialist",
       "company": "Ramp",
       "title": "Fraud Operations Specialist",
@@ -208,22 +192,6 @@
       "headsUp": "This is a 3-month 1099 contract with no benefits. It asks for 2–3+ years of medical billing/RCM and patient/insurance AR, plus hands-on Athena experience.",
       "url": "https://job-boards.greenhouse.io/midihealth/jobs/4726298005",
       "ats": "Greenhouse"
-    },
-    {
-      "id": "leap-rcm-analyst",
-      "company": "Leap",
-      "title": "RCM Analyst",
-      "pay": "$50,000–$55,000",
-      "location": "Remote (US, excluding AK, CA, CO, NY, and WA; Texas is eligible)",
-      "lane": "Healthcare",
-      "highlights": [
-        "Build and submit clean claims to payers and TPAs for infusion treatments",
-        "Post payments and reconcile ERA/EOBs",
-        "Use an AI-assisted billing platform to review invoices and flag process gaps"
-      ],
-      "headsUp": "Requires 2+ years in medical billing, claims, or revenue cycle, plus working knowledge of HCPCS (especially J-codes), CPT, and ICD-10. Texas residents are eligible; AK, CA, CO, NY, and WA are excluded.",
-      "url": "https://jobs.ashbyhq.com/leap/e5eb1aaf-c9bd-4e18-8bb6-44b28c920364",
-      "ats": "Ashby"
     },
     {
       "id": "ophelia-patient-engagement-specialist",
@@ -655,6 +623,70 @@
       ],
       "headsUp": "This sits on Affirm's Revenue team and leans toward account management, including spotting upsell opportunities. It asks for 2+ years in account management, client success, or a related client-facing role, plus Salesforce or a similar CRM. New hires usually start at the low end of the range and attend an in-person onboarding. No visa sponsorship.",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8219403003",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "georgia-banking-company-ach-support-analyst",
+      "company": "Georgia Banking Company",
+      "title": "ACH Support Analyst",
+      "pay": "Not listed",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Process ACH origination files for a national group of high-volume ACH originators",
+        "Handle ACH disputes and fraud cases with clients and other financial institutions",
+        "AAP certification and NACHA rules knowledge are named as preferred qualifications"
+      ],
+      "headsUp": "Pay is not posted. This is an analyst role, not a manager title. The posting asks for flexibility to work different shifts and hours, and quarterly or as-needed travel to meet the team. PEP+ and ACH Tracker experience is listed as preferred. A bachelor's or equivalent experience is listed.",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681241",
+      "ats": "Paylocity"
+    },
+    {
+      "id": "alpaca-fraud-surveillance-analyst-ii",
+      "company": "Alpaca",
+      "title": "Fraud Surveillance Analyst II",
+      "pay": "Not listed",
+      "location": "Remote (North America)",
+      "lane": "Banking",
+      "highlights": [
+        "Run fraud investigations end to end, from alert triage to documentation and escalation",
+        "Cases include account takeover, identity theft, ACH fraud, and wire fraud",
+        "Help tune fraud detection rules alongside Compliance, AML, and Operations"
+      ],
+      "headsUp": "Pay is not posted (the listing only says competitive salary and stock options). Alpaca is a brokerage and clearing API company, and some cases involve crypto wallets. It asks for 2–4 years in fraud investigations or fraud operations. SQL is a plus, not required.",
+      "url": "https://job-boards.greenhouse.io/alpaca/jobs/6292156004",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "affirm-resolutions-associate-ii",
+      "company": "Affirm",
+      "title": "Resolutions Associate II",
+      "pay": "$53,000–$73,000 base (Texas and most states; $60K–$80K in higher-cost states)",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Own the procedures, scripts, and knowledge base used by Collections and Resolutions agents",
+        "Turn operational and compliance changes into clear agent guidance and team communications",
+        "Support audits, call quality reviews, and process changes in a regulated environment"
+      ],
+      "headsUp": "This is a knowledge-management and documentation role for collections agents, not hands-on payments work. It expects strong writing skills and experience using AI tools to draft content. The team supports Affirm's international markets. New hires usually start at the low end of the range and attend an in-person onboarding. No visa sponsorship.",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8233107003",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "concert-health-patient-connection-specialist",
+      "company": "Concert Health",
+      "title": "Patient Connection Specialist",
+      "pay": "$19.71–$26.44/hour",
+      "location": "Remote (posting lists California / Remote)",
+      "lane": "Healthcare",
+      "highlights": [
+        "Enroll patients in a behavioral-health Collaborative Care program by phone",
+        "English/Vietnamese bilingual team members handle Vietnamese outreach and scheduling calls",
+        "Healthcare billing experience is preferred, not required; call-center experience counts"
+      ],
+      "headsUp": "The pay is hourly and on the low side. It asks for 2+ years of call center, medical office, or registration experience. Your bank customer service may count, but check that. Hours are 11am–8pm Pacific (1pm–10pm Chicago time). It is a high-volume phone role with daily call metrics. The location reads \"California / Remote\", so confirm that Texas residents are eligible.",
+      "url": "https://job-boards.greenhouse.io/concerthealth/jobs/4528453009",
       "ats": "Greenhouse"
     }
   ]
