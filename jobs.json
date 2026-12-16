@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:30:00-06:00",
+  "updatedAt": "2026-12-16T07:30:00-06:00",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -31,22 +31,6 @@
       ],
       "headsUp": "Pay is not posted. Requires 10+ years of banking experience and at least 3 years of management experience, plus comfort with deposit ops, treasury management, digital banking, and compliance. A bachelor's degree is preferred (equivalent banking experience may be considered). Jack Henry SilverLake experience is preferred.",
       "url": "https://job-boards.greenhouse.io/climatefirstbank/jobs/4330927009",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "rocket-money-bizops-manager-deposit-products",
-      "company": "Rocket Money",
-      "title": "Business Operations Manager — Deposit Products",
-      "pay": "$120,000–$160,000 + bonus",
-      "location": "Remote (US); also listed for NYC, San Francisco, Washington, D.C., and Detroit",
-      "lane": "Banking",
-      "highlights": [
-        "Own business operations for FBO savings and a new high-yield savings product",
-        "Be the operational point of contact for bank partners, processors, and internal teams",
-        "Build procedures across exceptions, compliance, support, and escheatment"
-      ],
-      "headsUp": "This is product/business operations for deposit products, not a classic back-office ACH or wire queue. It asks for 4+ years in business operations, strategy, or product operations, and prefers experience launching deposit products at a regulated fintech.",
-      "url": "https://job-boards.greenhouse.io/truebill/jobs/8042051003",
       "ats": "Greenhouse"
     },
     {
@@ -370,22 +354,6 @@
       "ats": "ADP"
     },
     {
-      "id": "first-business-bank-treasury-mgmt-support-associate-ii",
-      "company": "First Business Bank",
-      "title": "Treasury Management Support Associate II",
-      "pay": "Not listed",
-      "location": "Remote (US) — fully remote, 10am–7pm CT",
-      "lane": "Banking",
-      "highlights": [
-        "Fully remote treasury management support for business clients: ACH services, Positive Pay, remote deposit capture, business online banking",
-        "Product setup, client onboarding, troubleshooting, and training — NACHA rules knowledge is preferred, and you're AAP certified",
-        "Asks for 1–3+ years in treasury management, ACH operations, deposit operations, or commercial banking support"
-      ],
-      "headsUp": "Posted around Nov 5, 2026. Pay isn't listed (the posting mentions an annual incentive and profit sharing). This is an associate-level, client-facing support role, a step down from your manager title. The shift is 10am–7pm Central. The Jobvite page lists the location as \"Remote, Wisconsin\" while the description says fully remote, and it mentions occasional in-person client training, so confirm travel expectations.",
-      "url": "https://jobs.jobvite.com/firstbusinessbank/job/oYiVAfwv",
-      "ats": "Jobvite"
-    },
-    {
       "id": "axiscare-payment-operations-specialist",
       "company": "AxisCare",
       "title": "Payment Operations Specialist",
@@ -687,6 +655,22 @@
       ],
       "headsUp": "The pay is hourly and on the low side. It asks for 2+ years of call center, medical office, or registration experience. Your bank customer service may count, but check that. Hours are 11am–8pm Pacific (1pm–10pm Chicago time). It is a high-volume phone role with daily call metrics. The location reads \"California / Remote\", so confirm that Texas residents are eligible.",
       "url": "https://job-boards.greenhouse.io/concerthealth/jobs/4528453009",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "srs-acquiom-fulfillment-analyst",
+      "company": "SRS Acquiom",
+      "title": "Fulfillment Analyst",
+      "pay": "$65,000–$73,000",
+      "location": "Remote (US) or hybrid Denver, CO",
+      "lane": "Banking",
+      "highlights": [
+        "Release escrow and M&A payout funds to shareholders by following instruction letters",
+        "Book deposits and prepare daily reconciliation of omnibus accounts; reconcile each deal before payment",
+        "Asks for 2–5 years of operations experience, preferably in financial services, which fits his deposit ops background"
+      ],
+      "headsUp": "Pay tops out at $73K, likely below a manager's pay; this is an analyst role. Occasional evenings and weekends, and remote hires visit Denver HQ about three times a year. The role also involves reading cap tables and legal deal documents and using SQL to pull status data.",
+      "url": "https://job-boards.greenhouse.io/srsacquiom/jobs/5316600007",
       "ats": "Greenhouse"
     }
   ]

@@ -1,5 +1,5 @@
 /* Job Swipe service worker — cache app shell + jobs for offline viewing. */
-const CACHE = "job-swipe-v25";
+const CACHE = "job-swipe-v26";
 const PRECACHE = [
   "./",
   "./index.html",
