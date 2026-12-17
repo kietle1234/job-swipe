@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:30:00-06:00",
+  "updatedAt": "2026-12-17T07:04:46-06:00",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -175,22 +175,6 @@
       ],
       "headsUp": "This is a 3-month 1099 contract with no benefits. It asks for 2–3+ years of medical billing/RCM and patient/insurance AR, plus hands-on Athena experience.",
       "url": "https://job-boards.greenhouse.io/midihealth/jobs/4726298005",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "ophelia-patient-engagement-specialist",
-      "company": "Ophelia",
-      "title": "Patient Engagement Specialist",
-      "pay": "$50,000",
-      "location": "Remote (US)",
-      "lane": "Healthcare",
-      "highlights": [
-        "First point of contact for patients of a telehealth opioid-use-disorder treatment program",
-        "High-volume patient communication through a ticketing system and other channels",
-        "Healthcare background is preferred, not required; customer-support experience counts"
-      ],
-      "headsUp": "The salary is a single posted figure of $50,000. The role includes weekend coverage: either Tuesday–Saturday or Sunday–Thursday, on Eastern Time hours (about 8am–4pm Chicago time). It is patient-facing support, not back-office operations.",
-      "url": "https://job-boards.greenhouse.io/ophelia/jobs/5477123008",
       "ats": "Greenhouse"
     },
     {
@@ -671,6 +655,22 @@
       ],
       "headsUp": "Pay tops out at $73K, likely below a manager's pay; this is an analyst role. Occasional evenings and weekends, and remote hires visit Denver HQ about three times a year. The role also involves reading cap tables and legal deal documents and using SQL to pull status data.",
       "url": "https://job-boards.greenhouse.io/srsacquiom/jobs/5316600007",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "climate-first-customer-obsession-representative",
+      "company": "Climate First Bank",
+      "title": "Customer Obsession Representative",
+      "pay": "Not listed",
+      "location": "Remote (US); Mon–Fri 8:30am–5:30pm Pacific",
+      "lane": "Banking",
+      "highlights": [
+        "Bank customer service: answer the main phone line and info inbox, handle account maintenance, product and rate questions",
+        "Flag suspicious activity and work with Compliance on potential fraud, a fit for his fraud/disputes background",
+        "Banking experience preferred; same remote-first bank as the other Climate First cards on the deck"
+      ],
+      "headsUp": "Pay is not posted. This is a front-line phone/email representative role, well below his manager level, with a sales component (product recommendations, consultative sales). Hours are fixed 8:30am–5:30pm Pacific (10:30am–7:30pm Central).",
+      "url": "https://job-boards.greenhouse.io/climatefirstbank/jobs/4541275009",
       "ats": "Greenhouse"
     }
   ]
