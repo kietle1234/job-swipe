@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:04:46-06:00",
+  "updatedAt": "2026-12-18",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -418,22 +418,6 @@
       "ats": "Greenhouse"
     },
     {
-      "id": "pathward-tax-customer-communications-specialist",
-      "company": "Pathward, N.A.",
-      "title": "Tax Customer Communications Specialist",
-      "pay": "$50,000–$84,000",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Handle complex chat, email, and outbound-call issues for Pathward's tax business clients (EROs) and taxpayers",
-        "Do quality reviews of check images, ID documents, and account details, plus ERO account setup and alerts",
-        "Train and mentor new communication agents, which fits your experience leading an ops team"
-      ],
-      "headsUp": "This is a customer communications and QA role in Pathward's tax-refund business, not deposit or payments ops, and the pay floor is below your current level. It asks for a bachelor's degree or equivalent experience. Expect 1–2 trips a year for offsites (overnight stays possible). The work may follow tax season, so ask about peak-season hours.",
-      "url": "https://job-boards.greenhouse.io/pathward/jobs/6279851004",
-      "ats": "Greenhouse"
-    },
-    {
       "id": "modern-health-provider-experience-associate",
       "company": "Modern Health",
       "title": "Provider Experience Associate",
@@ -671,6 +655,38 @@
       ],
       "headsUp": "Pay is not posted. This is a front-line phone/email representative role, well below his manager level, with a sales component (product recommendations, consultative sales). Hours are fixed 8:30am–5:30pm Pacific (10:30am–7:30pm Central).",
       "url": "https://job-boards.greenhouse.io/climatefirstbank/jobs/4541275009",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "mercury-customer-support-manager",
+      "company": "Mercury",
+      "title": "Customer Support Manager",
+      "pay": "$103,900–$116,800 + equity (outside NYC/LA/Seattle/SF Bay Area; $115,400–$129,800 in those hubs)",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Manage a team of Customer Support specialists handling U.S. banking and startup finance workflows",
+        "Partner cross-functionally with compliance, product, engineering, and banking partners to resolve escalations and improve processes",
+        "Build scalable workflows, coaching programs, and AI/automation tooling within regulatory and compliance guardrails"
+      ],
+      "headsUp": "Hands-on support management role (includes jumping into tickets during peak times), not a back-office ACH/wire deposit ops seat. Prefers high-growth tech/fintech support leadership experience and comfort with BI/data visualization tools like Omni or Metabase.",
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6260700004",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "branch-risk-controls-manager",
+      "company": "Branch",
+      "title": "Risk Controls Manager",
+      "pay": "$95,000–$110,000 + stock options",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Own fraud, scam, dispute, and ATO control paths (holds, locks, step-up verification, and user recovery) across money movement and cards",
+        "Document control paths and SOPs to partner-bank, internal audit, and regulatory exam standards; NACHA and Reg E knowledge is a direct match",
+        "Work across Product, Engineering, Operations, and Compliance to roll out and measure risk control changes"
+      ],
+      "headsUp": "Individual contributor program-owner role with no direct reports. Lists SQL/BI fluency and experience owning a customer risk score model as required, which may be a stretch if your background is mostly operational. Application requires a follow-up Persona identity check by email.",
+      "url": "https://job-boards.greenhouse.io/branch/jobs/8207594003",
       "ats": "Greenhouse"
     }
   ]
