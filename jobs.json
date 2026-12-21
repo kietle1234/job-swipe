@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:05:00-06:00",
+  "updatedAt": "2026-12-21T07:05:00-06:00",
   "jobs": [
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
@@ -15,22 +15,6 @@
       ],
       "headsUp": "Pay is not posted. This is a hands-on specialist role, not a manager title. Hours follow Eastern Time, and occasional U.S. travel is required for company events. The bank is a tobacco-free employer (non-smoker affirmation or a 90-day cessation commitment). Phoenix or Jack Henry SilverLake experience is preferred, not required.",
       "url": "https://job-boards.greenhouse.io/climatefirstbank/jobs/4338310009",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "climate-first-director-deposit-ops-treasury",
-      "company": "Climate First Bank",
-      "title": "Director, Deposit Operations & Treasury Management",
-      "pay": "Not listed",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Own day-to-day deposit operations: onboarding, wires, debit cards, ACH, checks/returns, and online banking",
-        "Lead the Treasury Management team and commercial TM operations",
-        "Set policies and controls, staff the team, and own audit/exam responses and conversions"
-      ],
-      "headsUp": "Pay is not posted. Requires 10+ years of banking experience and at least 3 years of management experience, plus comfort with deposit ops, treasury management, digital banking, and compliance. A bachelor's degree is preferred (equivalent banking experience may be considered). Jack Henry SilverLake experience is preferred.",
-      "url": "https://job-boards.greenhouse.io/climatefirstbank/jobs/4330927009",
       "ats": "Greenhouse"
     },
     {
@@ -434,22 +418,6 @@
       "ats": "Greenhouse"
     },
     {
-      "id": "affirm-customer-advocacy-associate-ii",
-      "company": "Affirm",
-      "title": "Customer Advocacy Associate II",
-      "pay": "$53,000–$73,000 (Texas and most states; $60K–$80K in CA, WA, NY, NJ, CT)",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Investigate and resolve escalated customer complaints filed with Affirm's bank partners and executive leadership",
-        "Work with Compliance, Legal, and Risk teams to fix root causes, which fits your disputes and regulatory background",
-        "Asks for only 1+ year in operations or customer support, so your 10+ years of bank ops clears the bar easily"
-      ],
-      "headsUp": "This is an associate-level complaints role, and the pay is below your current manager level; Affirm says new hires usually start near the bottom of the range. Customer contact is mostly by email. New hires are invited to an in-person onboarding.",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8221726003",
-      "ats": "Greenhouse"
-    },
-    {
       "id": "srs-acquiom-kyc-aml-analyst",
       "company": "SRS Acquiom",
       "title": "KYC/AML Analyst",
@@ -511,22 +479,6 @@
       ],
       "headsUp": "This is a stretch: it asks for 6+ years of disputes and fraud work in fintech or tech, plus 5+ years managing people, including leading managers or senior ICs. AI tooling, Lean Six Sigma, and Python or SQL are listed as pluses.",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/7821076003",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "pathward-manager-bsa-aml-ops-cases-2",
-      "company": "Pathward, N.A.",
-      "title": "Manager, BSA/AML Operations – Cases (Case Operations)",
-      "pay": "$72,000–$120,000 + annual incentive",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Supervise analysts on transaction-monitoring case investigations, EDD, and SAR referrals",
-        "Own case volumes, aging, SLAs and quality review, plus KPI and KRI reporting to management and the Board",
-        "Bank setting where ACH, card and deposit fund flows matter"
-      ],
-      "headsUp": "Bachelor's degree required; CAMS preferred. It wants solid BSA/AML investigations experience, prior supervision of analysts, and working knowledge of Actimize/FCRM monitoring systems.",
-      "url": "https://job-boards.greenhouse.io/pathward/jobs/6173734004",
       "ats": "Greenhouse"
     },
     {
@@ -687,6 +639,54 @@
       ],
       "headsUp": "Individual contributor program-owner role with no direct reports. Lists SQL/BI fluency and experience owning a customer risk score model as required, which may be a stretch if your background is mostly operational. Application requires a follow-up Persona identity check by email.",
       "url": "https://job-boards.greenhouse.io/branch/jobs/8207594003",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "affirm-loan-funding-servicing-ops-lead",
+      "company": "Affirm",
+      "title": "Loan Funding & Servicing Operations Lead",
+      "pay": "$115,000–$165,000 (TX / most US states); $130,000–$180,000 (CA, WA, NY, NJ, CT) + equity",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Execute Affirm Bank's daily loan funding workflow: validate funding populations, prepare wires/disbursements under dual controls, and monitor rejects, returns, and reversals",
+        "Reconcile daily servicer remittance wires, settlement accounts, loan tapes, and GL postings, and resolve transaction exceptions",
+        "Maintain operating procedures, approval evidence, and reconciliation logs for internal audit, compliance testing, and regulatory exams"
+      ],
+      "headsUp": "Requires 3+ years in consumer loan ops, loan funding/servicing, payments, or fintech/bank-partnership operations at a regulated bank, plus ACH/wire operations and dual-control experience. Leans into consumer installment lending (origination, loan sales, servicing tapes, TILA/Reg Z, ECOA/Reg B, FCRA/Reg V) beyond deposit ops. Strong Excel/Sheets required; SQL is a plus. Occasional off-hours funding, release, or incident support.",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8237191003",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "rocket-money-senior-analyst-fraud-aml",
+      "company": "Rocket Money",
+      "title": "Senior Analyst, Fraud and AML",
+      "pay": "$100,000–$125,000 + bonus",
+      "location": "Remote (US); also listed for Detroit, NYC, SF, and DC",
+      "lane": "Banking",
+      "highlights": [
+        "Triage and work daily fraud and AML alert and case queues covering account takeover, first-party and ACH abuse, and money mule activity",
+        "Investigate complex multi-account cases, maintain audit-ready documentation, and serve as backup on SAR referrals and bank partner escalations",
+        "Track SLAs, run quality checks on case decisions, and recommend rule and process improvements across deposit and brokerage products"
+      ],
+      "headsUp": "Asks for 4+ years of fraud operations experience with AML compliance for deposit and/or brokerage products at a fintech, with hands-on fraud triage. Certifications (CAFS, CAMS, CFCS, CFE) and a bachelor's degree are preferred, not required. Posting lists both Remote and Remote(EST) alongside office cities, so confirm Central Time hours are fine.",
+      "url": "https://job-boards.greenhouse.io/truebill/jobs/8041700003",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "branch-compliance-analyst",
+      "company": "Branch",
+      "title": "Compliance Analyst",
+      "pay": "$90,000–$97,000",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Review and disposition transaction monitoring alerts, investigate unusual activity, and escalate UAR referrals across deposit accounts and payments",
+        "Triage customer complaints for UDAAP and EFTA/Reg E compliance, gather transaction records, and draft timely responses",
+        "Work across AML/BSA, OFAC, EFTA/Reg E, ACH, and sponsor-bank compliance controls, plus annual policy reviews"
+      ],
+      "headsUp": "Requires 2–4 years of financial-services compliance experience (bank or sponsor-bank program preferred) and working knowledge of BSA/AML, OFAC, and EFTA/Reg E. NACHA rules, Reg CC/DD, SQL, and CAMS/CRCM are listed as plusses. Branch sends a separate Persona identity-verification link by email after you apply.",
+      "url": "https://job-boards.greenhouse.io/branch/jobs/8207561003",
       "ats": "Greenhouse"
     }
   ]
