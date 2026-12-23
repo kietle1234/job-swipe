@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-22T07:01:00-06:00",
+  "updatedAt": "2026-12-23T07:09:51-06:00",
   "jobs": [
+    {
+      "id": "pathward-program-director-fraud-operations",
+      "company": "Pathward, N.A.",
+      "title": "Program Director, Fraud Operations, Investigations & Intelligence",
+      "pay": "$72,000–$120,000 + annual performance incentive",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Lead end-to-end fraud operations, Level 2 investigations, and fraud intelligence at a nationally chartered bank",
+        "Deep alignment with ACH and card ecosystems, SAR/CTR referrals to BSA/AML, and audit/OCC exam readiness",
+        "Bachelor's or equivalent experience accepted; CFE/CAMS strongly preferred rather than hard-required"
+      ],
+      "headsUp": "Manager-of-managers director scope (overseeing the Fraud Alert Operations and Fraud Investigations managers) and lists 10+ years in fraud/investigations plus CFE/CAMS strongly preferred and Actimize/OCC exam exposure. Stretch above deposit ops, though Pathward explicitly invites applicants who don't check every box.",
+      "url": "https://job-boards.greenhouse.io/pathward/jobs/6185746004",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "perfectserve-shift-operations-coordinator",
+      "company": "PerfectServe",
+      "title": "Shift Operations Coordinator - US Remote",
+      "pay": "$65,000",
+      "location": "Remote (US)",
+      "lane": "Healthcare",
+      "highlights": [
+        "Lead shift operations and coach a small team of 5–6 agents at a clinical communication health-IT company",
+        "Requires 2+ years in a support/contact center plus coaching/leadership experience — no prior healthcare or claims background required",
+        "Hands-on queue management, SLAs, weekly 1:1 coaching, and real-time escalation handling"
+      ],
+      "headsUp": "Fixed shift in a 24/7/365 support environment that includes one weekend day (evening and overnight shifts earn a shift differential). Pay is $65,000 and scope is a frontline shift lead rather than a department manager.",
+      "url": "https://job-boards.greenhouse.io/perfectserve/jobs/6293425004",
+      "ats": "Greenhouse"
+    },
     {
       "id": "climate-first-deposit-ops-advanced-specialist",
       "company": "Climate First Bank",
@@ -192,22 +224,6 @@
       "headsUp": "This is an analytics-heavy role (large datasets, predictive analytics, model and rule monitoring), not an operations manager seat. It typically requires 8+ years of related experience with a bachelor's degree or equivalent. A master's degree is preferred, and consumer-credit experience is a plus.",
       "url": "https://job-boards.greenhouse.io/pathward/jobs/6225532004",
       "ats": "Greenhouse"
-    },
-    {
-      "id": "paxos-senior-compliance-associate-kyc",
-      "company": "Paxos",
-      "title": "Senior Compliance Associate, KYC",
-      "pay": "$116,000–$132,600 + 10% annual bonus and equity",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Independently run KYC onboarding, ongoing due diligence, and enhanced due diligence reviews for individual and institutional customers",
-        "Uses US KYC know-how (CIP, beneficial ownership, CDD/EDD, customer risk rating) from bank account opening and deposit work",
-        "Mentor junior analysts, improve KYC procedures, and support audits and regulatory exams"
-      ],
-      "headsUp": "Paxos is a regulated blockchain and stablecoin company, so customers and products are crypto-focused. The role is KYC review, not payments operations, and expects strong independent KYC case judgment. Paxos warns of recruiter scams: apply only through paxos.com/careers or the Ashby link, and trust only @paxos.com emails.",
-      "url": "https://jobs.ashbyhq.com/paxos/12285dd7-2993-4da2-946f-ddd6f768e0bd",
-      "ats": "Ashby"
     },
     {
       "id": "maven-manager-payments-reconciliation",
@@ -655,22 +671,6 @@
       ],
       "headsUp": "Requires 3+ years in risk or operations, working knowledge of SQL or another data analysis tool, and experience driving operational efficiency through automation and AI. Focuses on merchant/business onboarding policy reviews (Restricted Business Operations) rather than bank deposit or ACH operations.",
       "url": "https://stripe.com/jobs/search?gh_jid=8175824",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "hone-health-clinical-operations-specialist",
-      "company": "Hone Health",
-      "title": "Clinical Operations Specialist",
-      "pay": "$50,000–$60,000 + equity",
-      "location": "Remote (US)",
-      "lane": "Healthcare",
-      "highlights": [
-        "Manage patient-physician communications and documentation such as FSA letters and medical referrals",
-        "Triage and escalate physician and patient issues alongside Customer Service, clinical, and ops teams",
-        "Follow and continuously improve operational protocols at a remote-first telehealth clinic"
-      ],
-      "headsUp": "1+ year of healthcare/telemedicine experience is preferred, not required (candidates without healthcare experience are encouraged to apply). This is an individual-contributor associate/specialist role at a lower pay band than a bank operations manager.",
-      "url": "https://job-boards.greenhouse.io/honehealth/jobs/5517253008",
       "ats": "Greenhouse"
     }
   ]
