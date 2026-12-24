@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-23T07:09:51-06:00",
+  "updatedAt": "2026-12-24T07:05:00-06:00",
   "jobs": [
+    {
+      "id": "pathward-manager-bsa-aml-case-operations",
+      "company": "Pathward, N.A.",
+      "title": "Manager, BSA/AML Operations – Cases (Case Operations)",
+      "pay": "$72,000–$120,000 + annual performance incentive",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Direct people-management role leading analysts on Suspicious Activity Monitoring (SAM) case investigations, EDD escalations, and SAR/CTR referrals at a nationally chartered bank",
+        "Strong match for bank operations management, queue/SLA oversight, and funds-flow controls across ACH, cards, and partner banking programs",
+        "CAMS certification is preferred rather than required, and Pathward explicitly encourages applicants who don't check every box to apply"
+      ],
+      "headsUp": "Lists a Bachelor's degree, BSA/AML SAM case investigation leadership experience, and working knowledge of Actimize/FCRM enterprise transaction monitoring systems. Focuses on financial crimes case ops rather than day-to-day deposit/ACH processing.",
+      "url": "https://job-boards.greenhouse.io/pathward/jobs/6225581004",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "lithic-senior-aml-analyst",
+      "company": "Lithic",
+      "title": "Senior AML Analyst",
+      "pay": "$65,000–$139,000 + equity",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Own transaction monitoring tuning, complex suspicious activity investigations, UAR/SAR preparation, and bank-partner exam readiness at a card-issuing fintech",
+        "Calls for 3+ years of AML/BSA and transaction monitoring experience in fintech, payments, or a bank-partnered environment — no certification hard-required",
+        "High ceiling ($65K–$139K + equity) and fully remote across the US"
+      ],
+      "headsUp": "Expects direct experience investigating complex suspicious activity, preparing SARs/UARs independently, and deploying or tuning AI/agentic transaction monitoring tooling. Individual contributor analyst role rather than a people-manager seat.",
+      "url": "https://job-boards.greenhouse.io/lithic/jobs/6104066004",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "figure-financial-crimes-associate",
+      "company": "Figure Lending",
+      "title": "Financial Crimes Associate",
+      "pay": "$28.46–$42.69/hr",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Conduct KYB/KYC onboarding reviews, beneficial ownership checks, and transaction monitoring alerts with a standard Monday–Friday schedule",
+        "Accessible bar: 1+ year in AML, KYB/KYC, fraud, or compliance at a financial institution or fintech; CAMS/CFE favorably considered but not required",
+        "100% employer-paid medical/dental/vision on select plans plus 401(k) and 11 holidays"
+      ],
+      "headsUp": "Individual contributor associate role (~$59K–$89K annualized) that covers both fiat and crypto/blockchain transaction monitoring alerts, so it's a step down in title from Deposit Operations Manager.",
+      "url": "https://job-boards.greenhouse.io/figure/jobs/8873056002",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "pathward-financial-crimes-qa-analyst-ii",
+      "company": "Pathward, N.A.",
+      "title": "Financial Crimes Quality Assurance (QA) Analyst II",
+      "pay": "$50,000–$84,000 + annual performance incentive",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Second-line quality assurance and testing of financial crimes cases (AML, Sanctions, Fraud) at a nationally chartered bank",
+        "3–5+ years in financial crimes/compliance QA; CAMS, CFE, or CRCM listed as preferred rather than required",
+        "Fully remote with annual performance incentive and full bank benefits"
+      ],
+      "headsUp": "Lists a Bachelor's degree and 2LoD financial crimes QA/testing experience; lower pay band ($50K–$84K) and individual contributor scope compared to a Deposit Operations Manager role.",
+      "url": "https://job-boards.greenhouse.io/pathward/jobs/6296858004",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "midi-senior-ops-manager-analytics-workforce-planning",
+      "company": "Midi Health",
+      "title": "Senior Operations Manager, Analytics & Workforce Planning",
+      "pay": "$130K–$160K base + equity",
+      "location": "Remote (US)",
+      "lane": "Healthcare",
+      "highlights": [
+        "Own operational KPIs, queue/SLA analytics, and workforce capacity planning for high-volume remote operations teams",
+        "Healthcare operations experience is explicitly listed as a bonus, not a requirement",
+        "High compensation ($130K–$160K base + equity), W2 full-time remote with equipment and monthly remote stipends"
+      ],
+      "headsUp": "Senior IC analytics role asking for 7+ years in operations analytics or workforce planning, building forecasting and capacity models from scratch, and an AI-first analytics workflow (e.g., Claude Code). No direct frontline staff management.",
+      "url": "https://job-boards.greenhouse.io/midihealth/jobs/4757509005",
+      "ats": "Greenhouse"
+    },
     {
       "id": "pathward-program-director-fraud-operations",
       "company": "Pathward, N.A.",
@@ -159,22 +239,6 @@
       ],
       "headsUp": "Requires 2+ years in a high-volume, phone-based customer or client-services role. This is outbound member coordination for a home-modification program, not claims or billing. Healthcare, managed care, or home-health experience is preferred, not required. Spanish is a plus only.",
       "url": "https://job-boards.greenhouse.io/jukeboxhealth/jobs/4450415009",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "workit-health-member-experience-specialist",
-      "company": "Workit Health",
-      "title": "Member Experience Specialist",
-      "pay": "$22.50/hour",
-      "location": "Remote (US); hours 9:30am–6:00pm Pacific Time (11:30am–8:00pm Chicago time)",
-      "lane": "Healthcare",
-      "highlights": [
-        "Be the main point of contact for people joining and staying in a telemedicine addiction-treatment program",
-        "Answer inquiries by phone, email, and chat and help members enroll and navigate the app",
-        "Prior healthcare experience is not required; customer-service experience is"
-      ],
-      "headsUp": "This is member support and enrollment, not claims or back-office operations. It requires customer-service experience and a fixed 9:30am–6:00pm Pacific schedule (11:30am–8:00pm Chicago time). The pay is a posted flat $22.50 an hour.",
-      "url": "https://job-boards.greenhouse.io/workithealth/jobs/4476518009",
       "ats": "Greenhouse"
     },
     {
