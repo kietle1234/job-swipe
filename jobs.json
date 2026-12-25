@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-24T07:05:00-06:00",
+  "updatedAt": "2026-12-25T07:08:00-06:00",
   "jobs": [
+    {
+      "id": "affirm-bsa-compliance-manager-affirm-bank",
+      "company": "Affirm",
+      "title": "BSA Compliance Manager - Affirm Bank",
+      "pay": "$115,000–$165,000 (TX / most US states); $130,000–$180,000 (CA, WA, NY, NJ, CT) + equity",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Operational people-management role leading Affirm Bank's financial crimes investigations team, escalation queues, SLAs, and productivity standards",
+        "Own SAR filing decisions, 314(a)/OFAC reporting, transaction monitoring tuning requirements, and regulatory exam/audit readiness",
+        "Strong compensation ($115K–$165K in Texas + equity + 100% subsidized medical/dental/vision); Bachelor's or equivalent experience accepted and CAMS is preferred rather than required"
+      ],
+      "headsUp": "Asks for 8+ years in AML/KYC/Financial Crime Compliance with 3+ years as a manager/lead and direct experience writing/filing SARs and enhancing transaction monitoring/sanctions screening programs. Focuses on BSA/AML compliance operations rather than day-to-day deposit/ACH processing.",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8219408003",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "earnin-payroll-operations-specialist",
+      "company": "EarnIn",
+      "title": "Payroll Operations Specialist",
+      "pay": "$103,000–$126,000 + equity",
+      "location": "Remote (US, outside major-metro hiring zones; Houston/TX eligible)",
+      "lane": "Banking",
+      "highlights": [
+        "Direct daily ACH origination, verification, cutoff submission, reconciliation to bank confirmations, and resolution of ACH returns, rejects, and NOCs",
+        "Strong match for NACHA AAP certification and bank ACH/money-movement operations discipline",
+        "High pay for a specialist role ($103K–$126K base + equity) and explicitly remote-eligible outside coastal/major-metro hubs"
+      ],
+      "headsUp": "Lists 3+ years of payroll processing experience including federal/state/local payroll tax deposits and quarterly/annual tax filings (Forms 941, 940, W-2), plus multi-client payroll onboarding. Individual contributor specialist role rather than a manager title.",
+      "url": "https://job-boards.greenhouse.io/earnin/jobs/8458872",
+      "ats": "Greenhouse"
+    },
     {
       "id": "pathward-manager-bsa-aml-case-operations",
       "company": "Pathward, N.A.",
