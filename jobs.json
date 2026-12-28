@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-25T07:08:00-06:00",
+  "updatedAt": "2026-12-28T13:10:07-06:00",
   "jobs": [
+    {
+      "id": "pathward-senior-analyst-qc-bsa-aml-sanctions",
+      "company": "Pathward, N.A.",
+      "title": "Senior Analyst, Quality Control — BSA/AML & Sanctions Operations",
+      "pay": "$50,000–$84,000 + annual performance-based incentive",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Independent weekly quality-control reviews across BSA/AML & Sanctions alerts, cases, complex investigations, card issuing/prepaid, merchant acquiring, and digital/faster payments (Visa Direct / Mastercard Send)",
+        "Fully remote national bank role; Bachelor's degree is preferred (equivalent experience considered) and Pathward explicitly welcomes applicants who don't check every box",
+        "Strong tie-in to bank deposit/payments operations, fraud/disputes oversight, and audit/exam readiness"
+      ],
+      "headsUp": "Asks for 5+ years of BSA/AML alert review, investigations, or QC/QA experience and proficiency with Actimize, FCRM, and/or Bridger. Read-only QC analyst role with a lower base range ($50K–$84K) than manager-level roles, and CAMS is expected within 12 months of hire if not currently held.",
+      "url": "https://job-boards.greenhouse.io/pathward/jobs/6167361004",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "climate-first-sr-loan-servicing-specialist",
+      "company": "Climate First Bank",
+      "title": "Sr. Loan Servicing Specialist",
+      "pay": "Not listed",
+      "location": "Remote (US; Eastern Standard Hours)",
+      "lane": "Banking",
+      "highlights": [
+        "FDIC-insured bank operations role requiring only 2+ years of loan servicing or banking experience (High school diploma required; commercial loan experience and core systems are preferred, not required)",
+        "Day-to-day loan transaction processing, payments/payoffs, QC reviews, dual controls, audit/regulatory exam support, and client inquiries",
+        "Standout benefits: 100% employer-paid medical/dental/vision, 401(k) with 6% employer match (no vesting period), and employee stock options"
+      ],
+      "headsUp": "Pay is not posted. Focuses on loan servicing rather than deposit/ACH operations, works Eastern Standard Hours, is a tobacco-free employer, and uses a multi-stage Topgrading hiring process with cognitive/personality assessments and reference chats.",
+      "url": "https://job-boards.greenhouse.io/climatefirstbank/jobs/4531440009",
+      "ats": "Greenhouse"
+    },
+    {
+      "id": "parsley-health-clinical-coordinator-temp",
+      "company": "Parsley Health",
+      "title": "Clinical Coordinator (Temp)",
+      "pay": "$24/hr",
+      "location": "Remote (US; Eastern or Central time zone business hours)",
+      "lane": "Healthcare",
+      "highlights": [
+        "No prior healthcare experience required: asks for 1+ year in healthcare, operations, member experience, or as a medical assistant plus customer service/call center experience (EMR and healthcare terminology are preferred only)",
+        "Full-time (40 hrs/week) remote M–F regular business hours in Eastern or Central time zone (fits Houston)",
+        "Good entry point into virtual clinic operations covering scheduling, lab-order coordination, vendor follow-up, and member support"
+      ],
+      "headsUp": "Temporary leave-coverage assignment expected to run ~Feb 1, 2027 through May 17, 2027 at $24/hr (non-exempt), and focused on frontline clinical coordination/messaging rather than management.",
+      "url": "https://job-boards.greenhouse.io/parsleyhealth/jobs/8242734003",
+      "ats": "Greenhouse"
+    },
     {
       "id": "affirm-bsa-compliance-manager-affirm-bank",
       "company": "Affirm",
