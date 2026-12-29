@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T13:10:07-06:00",
+  "updatedAt": "2026-12-29T07:05:00-06:00",
   "jobs": [
+    {
+      "id": "autointegrate-payments-operations-specialist",
+      "company": "Auto Integrate",
+      "title": "Payments Operations Specialist",
+      "pay": "Not listed",
+      "location": "Remote (US — Eastern or Central time zone)",
+      "lane": "Banking",
+      "highlights": [
+        "Directly matches ACH and settlement operations background: monitors ACH collections from fleets, coordinates payouts to repair shops, resolves failed/returned ACH payments, and reconciles settlement statements against bank activity",
+        "Fully remote in Eastern or Central time zone (fits Houston) with 3+ years payments/banking operations or reconciliation experience required — Kiet's 10+ years in deposit/ACH ops and NACHA AAP certification exceed the bar",
+        "Part of Fleetio (acquired Auto Integrate in 2025) with equity (ISOs), health/dental/vision, PTO, professional development and wellbeing stipends, and equipment stipend"
+      ],
+      "headsUp": "Pay is not posted. Individual contributor specialist role focused on B2B fleet/repair-shop network settlement rather than retail bank deposit management.",
+      "url": "https://job-boards.greenhouse.io/autointegrate/jobs/5333175007",
+      "ats": "Greenhouse"
+    },
     {
       "id": "pathward-senior-analyst-qc-bsa-aml-sanctions",
       "company": "Pathward, N.A.",
@@ -111,22 +127,6 @@
       ],
       "headsUp": "Expects direct experience investigating complex suspicious activity, preparing SARs/UARs independently, and deploying or tuning AI/agentic transaction monitoring tooling. Individual contributor analyst role rather than a people-manager seat.",
       "url": "https://job-boards.greenhouse.io/lithic/jobs/6104066004",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "figure-financial-crimes-associate",
-      "company": "Figure Lending",
-      "title": "Financial Crimes Associate",
-      "pay": "$28.46–$42.69/hr",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Conduct KYB/KYC onboarding reviews, beneficial ownership checks, and transaction monitoring alerts with a standard Monday–Friday schedule",
-        "Accessible bar: 1+ year in AML, KYB/KYC, fraud, or compliance at a financial institution or fintech; CAMS/CFE favorably considered but not required",
-        "100% employer-paid medical/dental/vision on select plans plus 401(k) and 11 holidays"
-      ],
-      "headsUp": "Individual contributor associate role (~$59K–$89K annualized) that covers both fiat and crypto/blockchain transaction monitoring alerts, so it's a step down in title from Deposit Operations Manager.",
-      "url": "https://job-boards.greenhouse.io/figure/jobs/8873056002",
       "ats": "Greenhouse"
     },
     {
