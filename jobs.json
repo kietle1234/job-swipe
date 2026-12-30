@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-29T07:05:00-06:00",
+  "updatedAt": "2026-12-30T07:20:00-06:00",
   "jobs": [
+    {
+      "id": "step-partner-operations-manager",
+      "company": "Step",
+      "title": "Partner Operations Manager",
+      "pay": "Not listed",
+      "location": "Remote (US) or San Mateo, CA — occasional travel",
+      "lane": "Banking",
+      "highlights": [
+        "Strong match for 10+ years of banking ops: owns day-to-day banking operations behind Step's accounts and cards — money movement, settlement, reconciliation exceptions, and sponsor bank relationships",
+        "Asks for working familiarity with ACH, clearing and settlement, disputes and chargebacks, plus owning escalations end to end — all core to Kiet's deposit/ACH and fraud/disputes background",
+        "Remote-first fintech; reports to the COO; stock options, medical/dental/vision, 401k with Safe Harbor match, flexible vacation, 12 weeks paid parental leave"
+      ],
+      "headsUp": "Pay is not posted. Wants 10+ years in senior banking ops, partner management, or payments leadership plus hands-on knowledge of debit/credit card programs (sponsor bank, processor, Visa/Mastercard) and partner/vendor SLA management — card-program depth may be lighter than his deposit/ACH experience. Occasional travel.",
+      "url": "https://job-boards.greenhouse.io/step/jobs/6304011004",
+      "ats": "Greenhouse"
+    },
     {
       "id": "autointegrate-payments-operations-specialist",
       "company": "Auto Integrate",
