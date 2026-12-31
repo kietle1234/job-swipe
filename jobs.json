@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-30T07:20:00-06:00",
+  "updatedAt": "2026-12-31T07:15:00-06:00",
   "jobs": [
+    {
+      "id": "affirm-senior-manager-operations-enablement",
+      "company": "Affirm",
+      "title": "Senior Manager, Operations Enablement",
+      "pay": "$173,000–$233,000 base (TX / most US states); $195,000–$255,000 (CA, WA, NY, NJ, CT) + equity",
+      "location": "Remote (US)",
+      "lane": "Banking",
+      "highlights": [
+        "Leads Knowledge, Training, and Quality for Affirm's servicing operations — a natural step up for a deposit ops manager who has trained teams, run QA, and owned customer-service outcomes",
+        "Wants 9+ years in operations or process improvement in regulated environments, with 4+ at a fintech or financial institution — Kiet's 10+ years in bank ops fits that",
+        "Top pay on the deck; remote-first, equity, 100% subsidized medical/dental/vision for you and dependents, monthly wellness and tech stipends"
+      ],
+      "headsUp": "This is a senior leadership stretch. It asks for hands-on experience building with generative AI, automation, low-code or analytics tools (not just overseeing tech teams), plus experience creating AI-ready knowledge and datasets. Those parts go beyond his ACH/deposit ops background. New hires usually start near the bottom of the pay range. No visa sponsorship.",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8241577003",
+      "ats": "Greenhouse"
+    },
     {
       "id": "step-partner-operations-manager",
       "company": "Step",
@@ -258,22 +274,6 @@
       "ats": "Paylocity"
     },
     {
-      "id": "servbank-deposit-operations-specialist",
-      "company": "Servbank",
-      "title": "Deposit Operations Specialist",
-      "pay": "$18.50–$23.47/hour",
-      "location": "Remote (US), unless you live within 50 miles of a Servbank office",
-      "lane": "Banking",
-      "highlights": [
-        "Process incoming and outgoing wires, ACH, and check items to deadline",
-        "Handle exceptions, returns, adjustments, research, and balancing",
-        "Review deposit activity for fraud and investigate suspicious wires, ACH, and checks"
-      ],
-      "headsUp": "The posted pay is $18.50–$23.47 an hour, well below a typical operations-manager range. Deposit-ops or treasury-ops experience is preferred, not required, and NACHA, Reg CC, and Reg E knowledge is called out. If you live within 50 miles of a Servbank office, the role is in-office rather than remote (no Houston office listed).",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4200274",
-      "ats": "Paylocity"
-    },
-    {
       "id": "ramp-fraud-operations-specialist",
       "company": "Ramp",
       "title": "Fraud Operations Specialist",
@@ -351,22 +351,6 @@
       ],
       "headsUp": "This is a 3-month 1099 contract with no benefits. It asks for 2–3+ years of medical billing/RCM and patient/insurance AR, plus hands-on Athena experience.",
       "url": "https://job-boards.greenhouse.io/midihealth/jobs/4726298005",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "unite-us-operations-analyst",
-      "company": "Unite Us",
-      "title": "Operations Analyst",
-      "pay": "$55,000–$62,000",
-      "location": "Remote (US); up to 5% travel",
-      "lane": "Healthcare",
-      "highlights": [
-        "Build and improve processes, playbooks, and training for the Platform Operations team",
-        "Manage platform configurations for community, healthcare, and government network organizations, including payments contract/fee schedule setup",
-        "Run quality assurance and data-integrity reviews and track team KPIs"
-      ],
-      "headsUp": "This is platform/process operations at a health-and-social-care network tech company, not patient-facing work; no healthcare experience is listed as required. It mentions experience with Jira or Asana-type task tools. Background check includes education verification.",
-      "url": "https://job-boards.greenhouse.io/uniteus/jobs/8944898002",
       "ats": "Greenhouse"
     },
     {
@@ -656,22 +640,6 @@
       "headsUp": "This sits on Affirm's Revenue team and leans toward account management, including spotting upsell opportunities. It asks for 2+ years in account management, client success, or a related client-facing role, plus Salesforce or a similar CRM. New hires usually start at the low end of the range and attend an in-person onboarding. No visa sponsorship.",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8219403003",
       "ats": "Greenhouse"
-    },
-    {
-      "id": "georgia-banking-company-ach-support-analyst",
-      "company": "Georgia Banking Company",
-      "title": "ACH Support Analyst",
-      "pay": "Not listed",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Process ACH origination files for a national group of high-volume ACH originators",
-        "Handle ACH disputes and fraud cases with clients and other financial institutions",
-        "AAP certification and NACHA rules knowledge are named as preferred qualifications"
-      ],
-      "headsUp": "Pay is not posted. This is an analyst role, not a manager title. The posting asks for flexibility to work different shifts and hours, and quarterly or as-needed travel to meet the team. PEP+ and ACH Tracker experience is listed as preferred. A bachelor's or equivalent experience is listed.",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681241",
-      "ats": "Paylocity"
     },
     {
       "id": "alpaca-fraud-surveillance-analyst-ii",
