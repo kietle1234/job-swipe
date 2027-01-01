@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-31T07:15:00-06:00",
+  "updatedAt": "2027-01-01T07:15:00-06:00",
   "jobs": [
+    {
+      "id": "doordash-manager-so-payment-fraud",
+      "company": "DoorDash",
+      "title": "Manager, S&O Payment Fraud",
+      "pay": "$136,000–$200,000 base (US national range) + equity",
+      "location": "Remote (US) or Chicago, Austin, Denver, Philadelphia, Phoenix",
+      "lane": "Banking",
+      "highlights": [
+        "Owns fraud losses, chargeback rates, payment approval rates and false positives for DoorDash's new fintech products — squarely in Kiet's fraud/disputes and payments wheelhouse",
+        "Asks for experience in payments operations, chargebacks/disputes or fraud/risk strategy plus 5+ years in operations or related work; Kiet's 10+ years in bank deposit ops fits",
+        "Strong pay with equity, 401(k) match, 16 weeks paid parental leave, flexible PTO"
+      ],
+      "headsUp": "This is an individual-contributor strategy role (no direct reports) that leans on analytics: it asks for SQL proficiency, advanced Excel, building business cases, and a bachelor's degree. First posted Dec 8; they expect to fill it by Feb 8, 2027.",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8463800",
+      "ats": "Greenhouse"
+    },
     {
       "id": "affirm-senior-manager-operations-enablement",
       "company": "Affirm",
@@ -402,22 +418,6 @@
       "ats": "Greenhouse"
     },
     {
-      "id": "branch-risk-recovery-contact-ops-manager",
-      "company": "Branch",
-      "title": "Risk and Recovery Contact Operations Manager",
-      "pay": "$95,000–$105,000 + stock options",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Own the 24/7 BPO phone and chat operation for fraud claims, dispute intake, account unlocks, and account takeover",
-        "Set call flows, identity verification steps, QA, and training for front-line agents",
-        "Requires 2+ years in fraud, disputes, chargebacks, or payments ops at a financial institution; Reg E error resolution is a plus"
-      ],
-      "headsUp": "This is an individual contributor role with no direct reports, even though it says Manager. It requires 4–6 years of contact center operations, including 2+ years working directly with a BPO/offshore partner, plus hands-on workforce management (forecasting, scheduling, intraday) and experience building QA programs. He may be light on BPO and workforce management. Some meetings may fall outside normal hours, and there may be occasional travel to BPO sites.",
-      "url": "https://job-boards.greenhouse.io/branch/jobs/8207574003",
-      "ats": "Greenhouse"
-    },
-    {
       "id": "lithic-senior-compliance-analyst",
       "company": "Lithic",
       "title": "Senior Compliance Analyst",
@@ -751,22 +751,6 @@
       ],
       "headsUp": "Requires 3+ years in consumer loan ops, loan funding/servicing, payments, or fintech/bank-partnership operations at a regulated bank, plus ACH/wire operations and dual-control experience. Leans into consumer installment lending (origination, loan sales, servicing tapes, TILA/Reg Z, ECOA/Reg B, FCRA/Reg V) beyond deposit ops. Strong Excel/Sheets required; SQL is a plus. Occasional off-hours funding, release, or incident support.",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8237191003",
-      "ats": "Greenhouse"
-    },
-    {
-      "id": "branch-compliance-analyst",
-      "company": "Branch",
-      "title": "Compliance Analyst",
-      "pay": "$90,000–$97,000",
-      "location": "Remote (US)",
-      "lane": "Banking",
-      "highlights": [
-        "Review and disposition transaction monitoring alerts, investigate unusual activity, and escalate UAR referrals across deposit accounts and payments",
-        "Triage customer complaints for UDAAP and EFTA/Reg E compliance, gather transaction records, and draft timely responses",
-        "Work across AML/BSA, OFAC, EFTA/Reg E, ACH, and sponsor-bank compliance controls, plus annual policy reviews"
-      ],
-      "headsUp": "Requires 2–4 years of financial-services compliance experience (bank or sponsor-bank program preferred) and working knowledge of BSA/AML, OFAC, and EFTA/Reg E. NACHA rules, Reg CC/DD, SQL, and CAMS/CRCM are listed as plusses. Branch sends a separate Persona identity-verification link by email after you apply.",
-      "url": "https://job-boards.greenhouse.io/branch/jobs/8207561003",
       "ats": "Greenhouse"
     },
     {
